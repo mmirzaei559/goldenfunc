@@ -1,0 +1,41 @@
+import Link from 'next/link';
+import Image from 'next/image';
+import styles from './Navbar.module.css';
+
+export default function Navbar() {
+    return (
+        <nav className={styles.navBar}>
+            <div id="navContainer">
+                <section className={styles.wrapper}>
+                    <Link className={styles.logo} href={'/'}>
+                        <Image
+                            className={styles.img}
+                            src="/logo/logo.svg"
+                            alt="start"
+                            width={60}
+                            height={60}
+                        />
+                    </Link>
+
+                    <ul className={styles.navBarLinkBox}>
+                        <Link id="contactUs" href={'/contact-us'} className={styles.link}>
+                            تماس‌با‌ما
+                        </Link>
+                        <Link
+                            id="pricing"
+                            href={'/cheap-website-design-services'}
+                            className={styles.link}>
+                            تعرفه‌ها
+                        </Link>
+                        <Link id="services" href={'/services'} className={styles.link}>
+                            خدمات
+                        </Link>
+                        <Link id="home" href={'/'} className={styles.link}>
+                            صفحه‌نخست
+                        </Link>
+                    </ul>
+                </section>
+            </div>
+        </nav>
+    );
+}

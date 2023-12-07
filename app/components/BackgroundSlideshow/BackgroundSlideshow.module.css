@@ -1,0 +1,110 @@
+.backgroundSlideshow {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+.slideshow,
+.slideshow:after {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0px;
+    left: 0px;
+    z-index: 0;
+}
+.slideshow:after {
+    content: '';
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+.slideshow .li .span {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    color: transparent;
+    background-size: contain;
+    background-position: 50% 50%;
+    background-repeat: none;
+    opacity: 0;
+    z-index: 0;
+    -webkit-animation: imageAnimation 36s linear infinite alternate;
+    -moz-animation: imageAnimation 36s linear infinite alternate;
+    -o-animation: imageAnimation 36s linear infinite alternate;
+    -ms-animation: imageAnimation 36s linear infinite alternate;
+    animation: imageAnimation 36s linear infinite alternate;
+}
+
+.slideshow .span {
+    background-image: url(../../../public/header/bg_header.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+@keyframes imageAnimation {
+    0% {
+        transform: rotate(1.5deg);
+        opacity: 0.5;
+    }
+    10% {
+        transform: rotate(-1.5deg);
+        opacity: 1;
+    }
+    15% {
+        transform: scale(1.05);
+        animation-timing-function: ease-out;
+    }
+    20% {
+        transform: rotate(1.5deg);
+        opacity: 0.5;
+    }
+    30% {
+        transform: rotate(-1.5deg);
+        opacity: 1;
+    }
+    40% {
+        transform: rotate(1.5deg);
+        opacity: 0.5;
+    }
+    45% {
+        transform: scale(1);
+        animation-timing-function: ease-out;
+    }
+    50% {
+        transform: rotate(-1.5deg);
+        opacity: 1;
+    }
+    60% {
+        transform: rotate(1.5deg);
+        opacity: 0.5;
+    }
+
+    70% {
+        transform: rotate(-1.5deg);
+        opacity: 1;
+    }
+    75% {
+        transform: scale(1.05);
+        animation-timing-function: ease-out;
+    }
+    80% {
+        transform: rotate(1.5deg);
+        opacity: 0.5;
+    }
+
+    90% {
+        transform: rotate(-1.5deg);
+        opacity: 1;
+    }
+    95% {
+        transform: scale(1.05);
+        animation-timing-function: ease-out;
+    }
+    100% {
+        transform: rotate(1.5deg);
+        opacity: 0.5;
+    }
+}

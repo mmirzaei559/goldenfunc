@@ -1,0 +1,291 @@
+.contactUs {
+    background: linear-gradient(1deg, #25252b 0%, rgb(37 37 43) 7%, rgb(255 229 148 / 87%) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+.contactUsWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+.article {
+    background: white;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    padding: 15px 10px;
+    border-radius: 5px;
+    color: #25252b;
+    margin-bottom: 10px;
+}
+
+.articleWrapper {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-left: auto;
+}
+.articleWrapper .plan {
+    font-weight: 600;
+}
+.articleWrapper .title {
+    margin: 0 15px;
+}
+.form {
+    width: 100%;
+    background: #add8e617;
+    padding: 20px;
+    border-radius: 5px;
+}
+.formBlur {
+    filter: blur(3px);
+}
+.header {
+    width: 100%;
+    color: honeydew;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 5rem 0;
+    text-align: center;
+}
+.header .h1 {
+    font-size: 2vw;
+}
+.header .h3 {
+    font-size: 1.5vw;
+    margin: 2rem 0;
+}
+.header .h5 {
+    color: gold;
+}
+.formWrapper {
+    width: 100%;
+    text-align: center;
+}
+.formItem {
+    position: relative;
+    height: 80px;
+    overflow: hidden;
+    margin: 23px 0;
+}
+
+.formItem .input {
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    padding-top: 45px;
+    border: none;
+    background-color: transparent;
+    display: flex;
+    text-align: right;
+    padding-right: 10px;
+    direction: rtl;
+}
+.formItem .label {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    width: 100%;
+    height: 90%;
+    pointer-events: none;
+    border-bottom: 1px solid white;
+}
+.contentName {
+    position: absolute;
+    bottom: 0px;
+    right: 10px;
+    padding-bottom: 5px;
+    transition: all 0.3s ease;
+    font-size: 20px;
+}
+.formItem .input:focus {
+    outline: none;
+}
+
+.notEmpty {
+    transform: translateY(-150%);
+    font-size: 14px;
+    right: 10px;
+    color: #fce38a;
+}
+
+.formItem .input:focus + .label .contentName,
+.formItem .input:valid + .label .contentName {
+    transform: translateY(-150%);
+    font-size: 14px;
+    right: 10px;
+    color: #fce38a;
+}
+.formItem .input:focus + .label::after,
+.formItem .input:valid + .label::after {
+    transform: translateX(0%);
+}
+
+.validationWrapper {
+    margin-top: 53px;
+}
+.validationList {
+    padding: 0 15px;
+    text-align: justify;
+    list-style: circle;
+    direction: rtl;
+    font-weight: 700;
+}
+
+.validValue {
+    color: #3fa466;
+}
+.invalidValue {
+    color: #d2cfca;
+}
+
+.captchaBox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    padding: 10px;
+    margin-top: 50px;
+}
+
+.captchaBox .wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+}
+.captchaBox .wrapper .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.captchaBox .item .img {
+    width: 198px;
+    height: 50px;
+    border-radius: 5px;
+}
+
+.captchaBox .wrapper .top .refresh {
+    width: 40px;
+    cursor: pointer;
+}
+.captchaBox .wrapper .bottom {
+    width: 100%;
+    height: 50px;
+    margin: 10px 0px;
+}
+.captchaBox .captchaInput {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    background: #6461564d;
+    color: honeydew;
+    border-radius: 5px;
+    font-size: 22px;
+    text-align: center;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.captchaBox .buttonBox {
+    height: auto;
+    display: flex;
+    width: 250px;
+}
+
+.submitButton {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    font-size: 20px;
+    background-color: #ffffff30;
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    padding: 10px 0;
+    transition: background-color 0.5s ease;
+}
+
+.submitButton:hover {
+    background-color: deepskyblue;
+    color: #242424;
+}
+
+.hideEndMessage {
+    display: none;
+}
+.successEndMessage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 1rem;
+    color: #3fa466;
+}
+.faildEndMessage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 1rem;
+    color: orangered;
+}
+
+.captchaBox .loading {
+    width: 60px;
+}
+.loadingBox {
+    position: fixed;
+    left: calc(50vw - 50px);
+    top: 30%;
+}
+
+/* .validCode {
+    box-shadow: 0px 2px 30px 0 #00ffbe;
+} */
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+    .header .h1 {
+        font-size: 4vw;
+    }
+    .header .h3,
+    .header .h5 {
+        font-size: 3vw;
+    }
+    .articleWrapper .title {
+        margin: 0 7px;
+    }
+    .article {
+        font-size: 13px;
+    }
+}
+@media screen and (min-width: 320px) and (max-width: 425px) {
+    .validationList {
+        font-size: 13px;
+    }
+    .contentName {
+        font-size: 15px;
+    }
+    .captchaBox {
+        justify-content: space-between;
+        padding: 0;
+    }
+    .captchaBox .buttonBox,
+    .captchaBox .wrapper {
+        width: 100%;
+    }
+    .submitButton {
+        width: 100%;
+        margin: 0;
+    }
+}

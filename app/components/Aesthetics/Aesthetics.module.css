@@ -1,0 +1,50 @@
+.aesthetics {
+    display: flex;
+    background: linear-gradient(0deg, #0f1445 0%, rgba(32, 32, 71, 1) 7%, rgb(53 184 153) 100%);
+    justify-content: center;
+    color: #3574b8;
+}
+
+.aesthetics .wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.aesthetics .wrapper .textwrapper {
+    color: #fff;
+}
+.aesthetics .wrapper .textwrapper .title {
+    margin: 110px 0 20px;
+    font-size: 1.6rem;
+    text-align: right;
+    color: #ffdc79;
+}
+.aesthetics .wrapper .textwrapper .header {
+    margin: 0 0 20px;
+    font-size: 2rem;
+    text-align: right;
+}
+.aesthetics .wrapper .textwrapper .description {
+    line-height: 2;
+    text-align: justify;
+    direction: rtl;
+}
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+    .aesthetics {
+        padding: 10px;
+    }
+    .aesthetics .wrapper .textwrapper .title {
+        font-size: 1rem;
+        margin: 30px 0 20px;
+    }
+    .aesthetics .wrapper .textwrapper .header {
+        font-size: 0.9rem;
+    }
+    .aesthetics .wrapper .textwrapper .description {
+        font-size: 0.7rem;
+    }
+    .aesthetics .wrapper .textwrapper .description.second {
+        display: none;
+    }
+}

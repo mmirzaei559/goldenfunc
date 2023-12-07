@@ -1,0 +1,10 @@
+.SepratorLines {
+    width: 100%;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 290px;
+    position: relative;
+    bottom: 0;
+    background-image: url(../../../public/seprator-lines/full-width-lines.png);
+}

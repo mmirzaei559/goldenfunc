@@ -1,0 +1,125 @@
+.title {
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+}
+
+.titleWrapp {
+    line-height: 2.1;
+    padding: 0 10%;
+    text-wrap: balance;
+    direction: rtl;
+    text-align: center;
+}
+
+.titleWrapp .box {
+    display: inline-block;
+    opacity: 0;
+    filter: blur(7px);
+    font-size: 1.5rem;
+}
+.titleWrapp .box .quote {
+    color: #3574b8;
+    font-weight: 900;
+}
+
+.titleWrapp .box:nth-child(1) {
+    animation: fade-in 6s 2.5s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(2) {
+    animation: fade-in 6s 2.2s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(3) {
+    animation: fade-in 6s 2.5s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(4) {
+    animation: fade-in 6s 2.2s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(5) {
+    animation: fade-in 6s 3s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(6) {
+    animation: fade-in 6s 2.7s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(7) {
+    animation: fade-in 6s 2.9s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(8) {
+    animation: fade-in 6s 3.5s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(9) {
+    animation: fade-in 6s 3.2s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(10) {
+    animation: fade-in 6s 4s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(11) {
+    animation: fade-in 6s 4.2s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(12) {
+    animation: fade-in 6s 3.9s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(13) {
+    animation: fade-in 6s 4.5s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(14) {
+    animation: fade-in 6s 4.8s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(15) {
+    animation: fade-in 6s 5.1s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(16) {
+    animation: fade-in 6s 4.9s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(17) {
+    animation: fade-in 6s 5s forwards linear 2;
+}
+
+.titleWrapp .box:nth-child(18) {
+    animation: fade-in 6.5s 6s forwards linear 2;
+}
+.titleWrapp .box:last-of-type {
+    color: #fff;
+    font-weight: 700;
+}
+
+@keyframes fade-in {
+    90% {
+        color: white;
+    }
+    100% {
+        opacity: 1;
+        filter: blur(0);
+    }
+}
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+    .title {
+        width: 100%;
+        top: 40%;
+        right: 0;
+        left: 0;
+    }
+    .titleWrapp .box {
+        font-size: 0.7rem;
+    }
+}

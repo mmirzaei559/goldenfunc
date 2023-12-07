@@ -1,0 +1,104 @@
+.developmentProcess {
+    display: flex;
+    justify-content: center;
+    color: #3574b8;
+}
+.developmentProcess .wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.developmentProcess .wrapper .textwrapper {
+    color: #fff;
+}
+.developmentProcess .wrapper .textwrapper .title {
+    margin: 110px 0 20px;
+    font-size: 1.6rem;
+    text-align: right;
+    color: #3574b8;
+}
+.developmentProcess .wrapper .textwrapper .header {
+    margin: 0 0 20px;
+    font-size: 2rem;
+    text-align: right;
+}
+.developmentProcess .wrapper .textwrapper .description {
+    line-height: 2;
+    text-align: justify;
+    direction: rtl;
+}
+
+.developmentProcess .wrapper .hideAnimate {
+    direction: rtl;
+    display: flex;
+    justify-content: center;
+    margin: 5rem 0;
+    flex-wrap: wrap;
+}
+.developmentProcess .wrapper .steps {
+    display: flex;
+    width: 11%;
+    align-items: center;
+    justify-content: center;
+}
+.developmentProcess .wrapper .steps .firstBox {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+    height: 130px;
+}
+
+.developmentProcess .wrapper .steps .firstBox .title {
+    font-size: 1rem;
+    margin-top: 1rem;
+    color: #ffffff;
+}
+.developmentProcess .stepsWrapper {
+    display: flex;
+    flex-direction: row-reverse;
+    margin: 3rem 0;
+}
+
+@media screen and (min-width: 425px) and (max-width: 768px) {
+    .developmentProcess .wrapper .textwrapper .title {
+        font-size: 1.5rem !important;
+    }
+    .developmentProcess .wrapper .textwrapper .header {
+        font-size: 1.3rem !important;
+    }
+    .developmentProcess .wrapper .textwrapper .description {
+        font-size: 1rem !important;
+    }
+}
+@media screen and (min-width: 320px) and (max-width: 768px) {
+    .developmentProcess {
+        padding: 10px;
+    }
+    .developmentProcess .wrapper .textwrapper .title {
+        font-size: 1rem;
+        margin: 30px 0;
+    }
+    .developmentProcess .wrapper .textwrapper .header {
+        font-size: 0.9rem;
+    }
+    .developmentProcess .wrapper .textwrapper .description {
+        font-size: 0.7rem;
+    }
+    .developmentProcess .stepsWrapper {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 0;
+    }
+    .developmentProcess .wrapper .steps {
+        display: flex;
+        width: 24%;
+        align-items: center;
+        justify-content: center;
+        margin: 40px 0;
+    }
+    .developmentProcess .wrapper .steps .firstBox .title {
+        font-size: 0.8rem;
+    }
+}
