@@ -23,6 +23,14 @@ export const metadata: Metadata = {
             'max-snippet': -1,
         },
     },
+    twitter: {
+        card: 'summary_large_image',
+        title: 'Web Design Agency - GoldenFunc',
+        site: '@goldenfunc1',
+        description: 'Web Design Agency',
+        creator: '@goldenfunc1',
+        images: ['https://twitter.com/goldenfunc1/photo'],
+    },
     openGraph: {
         title: 'GoldenFunc',
         description:
