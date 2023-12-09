@@ -23,34 +23,34 @@ export default function cheapWebsiteDesignServices() {
                         </div>
                         <ul>
                             <li className={styles.option}>
-                                حداکثر <strong>3</strong> صفحه
+                                حداکثر <span>3</span> صفحه
                             </li>
                             <li className={styles.option}>
-                                <strong>واکنش گرا موبایل تبلت</strong>
+                                <span>واکنش گرا موبایل تبلت</span>
                             </li>
                             <li className={styles.option}>
-                                میزبان وب <strong>1</strong> سال
+                                میزبان وب <span>1</span> سال
                             </li>
                             <li className={styles.option}>
-                                (.com/.ir) دامنه <strong>2 </strong> عدد
+                                (.com/.ir) دامنه <span>2 </span> عدد
                             </li>
                             <li className={styles.option}>
-                                <strong>SSL</strong> گواهی
+                                <span>SSL</span> گواهی
                             </li>
                             <li className={styles.option}>
-                                ایمیل تجاری <strong>3</strong> عدد
+                                ایمیل تجاری <span>3</span> عدد
                             </li>
                             <li className={styles.option}>
-                                <strong>ایجاد صفحه در رسانه‌های اجتماعی</strong>
+                                <span>ایجاد صفحه در رسانه‌های اجتماعی</span>
                             </li>
                             <li className={styles.option}>
-                                <strong>SEO</strong> رعایت اصول
+                                <span>SEO</span> رعایت اصول
                             </li>
                             <li className={styles.option}>
-                                <strong>PWA</strong> قابلیت
+                                <span>PWA</span> قابلیت
                             </li>
                             <li className={styles.option}>
-                                پشتیبانی فنی <strong>6</strong> ماه
+                                پشتیبانی فنی <span>6</span> ماه
                             </li>
                         </ul>
                         <Link
@@ -73,34 +73,34 @@ export default function cheapWebsiteDesignServices() {
                         </div>
                         <ul>
                             <li className={styles.option}>
-                                حداکثر <strong>6</strong> صفحه
+                                حداکثر <span>6</span> صفحه
                             </li>
                             <li className={styles.option}>
-                                <strong>واکنش گرا موبایل تبلت</strong>
+                                <span>واکنش گرا موبایل تبلت</span>
                             </li>
                             <li className={styles.option}>
-                                میزبان وب <strong>1</strong> سال
+                                میزبان وب <span>1</span> سال
                             </li>
                             <li className={styles.option}>
-                                (.com/.ir) دامنه <strong>2 </strong> عدد
+                                (.com/.ir) دامنه <span>2 </span> عدد
                             </li>
                             <li className={styles.option}>
-                                <strong>SSL</strong> گواهی
+                                <span>SSL</span> گواهی
                             </li>
                             <li className={styles.option}>
-                                ایمیل تجاری <strong>6</strong> عدد
+                                ایمیل تجاری <span>6</span> عدد
                             </li>
                             <li className={styles.option}>
-                                <strong>ایجاد صفحه در رسانه‌های اجتماعی</strong>
+                                <span>ایجاد صفحه در رسانه‌های اجتماعی</span>
                             </li>
                             <li className={styles.option}>
-                                <strong>SEO</strong> رعایت اصول
+                                <span>SEO</span> رعایت اصول
                             </li>
                             <li className={styles.option}>
-                                <strong>PWA</strong> قابلیت
+                                <span>PWA</span> قابلیت
                             </li>
                             <li className={styles.option}>
-                                پشتیبانی فنی <strong>1</strong> سال
+                                پشتیبانی فنی <span>1</span> سال
                             </li>
                         </ul>
                         <Link
@@ -122,40 +122,40 @@ export default function cheapWebsiteDesignServices() {
                         </div>
                         <ul>
                             <li className={styles.option}>
-                                حداکثر <strong>9</strong> صفحه
+                                حداکثر <span>9</span> صفحه
                             </li>
                             <li className={styles.option}>
-                                <strong>واکنش گرا موبایل تبلت</strong>
+                                <span>واکنش گرا موبایل تبلت</span>
                             </li>
                             <li className={styles.option}>
-                                میزبان وب <strong>2</strong> سال
+                                میزبان وب <span>2</span> سال
                             </li>
                             <li className={styles.option}>
-                                (.com/.net/.ir) دامنه <strong>3 </strong> عدد
+                                (.com/.net/.ir) دامنه <span>3 </span> عدد
                             </li>
                             <li className={styles.option}>
-                                <strong>SSL</strong> گواهی
+                                <span>SSL</span> گواهی
                             </li>
                             <li className={styles.option}>
-                                ایمیل تجاری <strong>9</strong> عدد
+                                ایمیل تجاری <span>9</span> عدد
                             </li>
                             <li className={styles.option}>
-                                <strong>ایجاد صفحه در رسانه‌های اجتماعی</strong>
+                                <span>ایجاد صفحه در رسانه‌های اجتماعی</span>
                             </li>
                             <li className={styles.option}>
-                                <strong>SEO</strong> رعایت اصول
+                                <span>SEO</span> رعایت اصول
                             </li>
                             <li className={styles.option}>
-                                <strong>PWA</strong> قابلیت
+                                <span>PWA</span> قابلیت
                             </li>
                             <li className={styles.option}>
-                                پشتیبانی فنی <strong>1</strong> سال
+                                پشتیبانی فنی <span>1</span> سال
                             </li>
                             <li className={styles.option}>
-                                <strong>Google Analytics</strong> قابلیت
+                                <span>Google Analytics</span> قابلیت
                             </li>
                             <li className={styles.option}>
-                                قابلیت <strong>چت با مشتری </strong>
+                                قابلیت <span>چت با مشتری </span>
                             </li>
                         </ul>
                         <Link
@@ -177,43 +177,43 @@ export default function cheapWebsiteDesignServices() {
                         </div>
                         <ul>
                             <li className={styles.option}>
-                                حداکثر <strong>12</strong> صفحه
+                                حداکثر <span>12</span> صفحه
                             </li>
                             <li className={styles.option}>
-                                <strong>واکنش گرا موبایل تبلت</strong>
+                                <span>واکنش گرا موبایل تبلت</span>
                             </li>
                             <li className={styles.option}>
-                                میزبان وب <strong>3</strong> سال
+                                میزبان وب <span>3</span> سال
                             </li>
                             <li className={styles.option}>
-                                (.com/.net/.org/.ir) دامنه <strong>4 </strong> عدد
+                                (.com/.net/.org/.ir) دامنه <span>4 </span> عدد
                             </li>
                             <li className={styles.option}>
-                                <strong>SSL</strong> گواهی
+                                <span>SSL</span> گواهی
                             </li>
                             <li className={styles.option}>
-                                ایمیل تجاری <strong>12</strong> عدد
+                                ایمیل تجاری <span>12</span> عدد
                             </li>
                             <li className={styles.option}>
-                                <strong>ایجاد صفحه در رسانه‌های اجتماعی</strong>
+                                <span>ایجاد صفحه در رسانه‌های اجتماعی</span>
                             </li>
                             <li className={styles.option}>
-                                <strong>SEO</strong> رعایت اصول
+                                <span>SEO</span> رعایت اصول
                             </li>
                             <li className={styles.option}>
-                                <strong>PWA</strong> قابلیت
+                                <span>PWA</span> قابلیت
                             </li>
                             <li className={styles.option}>
-                                پشتیبانی فنی <strong>2</strong> سال
+                                پشتیبانی فنی <span>2</span> سال
                             </li>
                             <li className={styles.option}>
-                                <strong>Google Analytics</strong> قابلیت
+                                <span>Google Analytics</span> قابلیت
                             </li>
                             <li className={styles.option}>
-                                قابلیت <strong>چت با مشتری </strong>
+                                قابلیت <span>چت با مشتری </span>
                             </li>
                             <li className={styles.option}>
-                                <strong>sms پنل ارسال </strong>
+                                <span>sms پنل ارسال </span>
                             </li>
                         </ul>
                         <Link

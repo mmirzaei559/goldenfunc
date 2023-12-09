@@ -1,5 +1,5 @@
-import dbConnect from '../../lib/mongodb';
-import Contact from '../../models/contact';
+import dbConnect from '../../db/lib/mongodb';
+import Contact from '../../db/models/contact';
 import { NextResponse } from 'next/server';
 import mongoose from 'mongoose';
 

@@ -15,7 +15,7 @@ export default function Why() {
                         </h3>
                         <div className={styles.principles}>
                             <h1>
-                                <span className={styles.point}>کیفیت</span> همان تبلغ است
+                                <span className={styles.point}>کیفیت</span> همان تبلیغ است
                             </h1>
                             <h1>
                                 <span className={styles.point}>زمان‌بندی</span> همان نظم است

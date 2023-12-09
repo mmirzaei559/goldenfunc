@@ -12,12 +12,7 @@ export default function HeaderTitle() {
                     <h1 className={styles.box}> شما تخصص تیم ما</h1>
                     <h1 className={styles.box}> </h1>
                     <h1 className={styles.box}>&nbsp;است،&nbsp;</h1>
-                    <h1 className={styles.box}>
-                        تیمی
-                        <span className={styles.quote}>"</span>
-                        خلاق و باتجربه
-                        <span className={styles.quote}>"</span>
-                    </h1>
+                    <h1 className={styles.box}>تیمی خلاق و باتجربه</h1>
                     <h1 className={styles.box}>&nbsp;در طراحی&nbsp;</h1>
                     <h1 className={styles.box}>&nbsp;وب اپلیکیشن های&nbsp;</h1>
                     <h1 className={styles.box}>مدیریتی، حسابداری،</h1>
