@@ -438,7 +438,8 @@ export default function ContactUs() {
                                                   : styles.invalidValue
                                           }
                                         `}>
-                                        مقدار قسمت سبز تصویر را به انگلیسی وارد کپچا نمایید
+                                        مقدار قسمت <span className={styles.validPart}>سبز</span>{' '}
+                                        تصویر را به انگلیسی وارد کپچا نمایید
                                     </li>
                                 </ul>
                             </div>

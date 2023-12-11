@@ -140,6 +140,11 @@
 .validValue {
     color: #3fa466;
 }
+.validPart {
+    color: #3fa466;
+    border: 2px solid yellow;
+    padding: 0 5px;
+}
 .invalidValue {
     color: #d2cfca;
 }
