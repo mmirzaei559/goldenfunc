@@ -3,17 +3,17 @@ This is a [GoldenFunc](https://goldenfunc.com/)
 ## Conventional Commits
 
 ```bash
-Feat– feature
+Feat  - feature
 # or
-Fix– bug fixes
+Fix   - bug fixes
 # or
-Docs– changes to the documentation like README
+Docs  - changes to the documentation like README
 # or
-Style– style or formatting change
+Style - style or formatting change
 # or
-Perf – improves code performance
+Perf  - improves code performance
 # or
-Test– test a feature
+Test  - test a feature
 ```
 
 <!-- Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
