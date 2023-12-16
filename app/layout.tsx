@@ -6,9 +6,9 @@ import Footer from './components/Footer/Footer';
 
 const vazirmatn = Vazirmatn({ subsets: ['arabic', 'latin'], weight: ['400', '700', '900'] });
 export const metadata: Metadata = {
-    title: 'Web Design Agency - GoldenFunc',
+    title: 'Web Design Agency - GoldenFunc - آژانس طراحی سایت گلدن فانک',
     description:
-        'Website Development Company. Full-stack Web Agency With Highly Experienced React.js Developers, java Developers, Coders, SEO experts &amp; Designers',
+        'Website Development Company. Full-stack Web Agency With Highly Experienced React.js Developers, java Developers, Coders, SEO experts &amp; Designers, شرکت طراحی سایت طراحی وب اپلیکیشن طراحی فرم ساز طراحی فروشگاه طراحی وب سایت ، طراحی وب سایت ارزان، طراحی سایت ارزان ، طراحی سایت فوری ، طراحی سایت حرفه ای',
     category: 'technology',
     robots: {
         index: false,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'Web Design Agency - GoldenFunc',
         site: '@goldenfunc1',
-        description: 'Web Design Agency',
+        description: 'Web Design Agency - شرکت طراحی سایت',
         creator: '@goldenfunc1',
         images: ['https://twitter.com/goldenfunc1/photo'],
     },
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
         description:
             'Website Development Company. Full-stack Web Agency With Highly Experienced React.js Developers, java Developers, Coders, SEO experts &amp; Designers',
         url: 'https://GoldenFunc.com',
-        siteName: 'GoldenFunc : Professional Web Design Agency',
+        siteName: 'GoldenFunc : Professional Web Design Agency - شرکت طراحی سایت',
         locale: 'fa_IR',
         type: 'website',
     },
