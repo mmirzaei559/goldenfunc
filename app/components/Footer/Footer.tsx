@@ -9,6 +9,7 @@ export default function Footer() {
                 <section className={styles.wrapper}>
                     <article className={styles.article}>
                         <Image
+                            loading="lazy"
                             className={styles.logo}
                             src="/logo/logo.svg"
                             alt="logo"
@@ -22,21 +23,35 @@ export default function Footer() {
                     </article>
                     <article>
                         <ul className={styles.linkBox}>
-                            <Link id="contactUs" href={'/contact-us'} className={styles.link}>
-                                تماس‌با‌ما
-                            </Link>
-                            <Link
-                                id="pricing"
-                                href={'/cheap-website-design-services'}
-                                className={styles.link}>
-                                تعرفه‌ها
-                            </Link>
-                            <Link id="services" href={'/services'} className={styles.link}>
-                                خدمات
-                            </Link>
-                            <Link id="home" href={'/'} className={styles.link}>
-                                صفحه‌نخست
-                            </Link>
+                            <li className={styles.li}>
+                                <Link
+                                    id="footer-link-contactUs"
+                                    href={'/contact-us'}
+                                    className={styles.link}>
+                                    تماس‌با‌ما
+                                </Link>
+                            </li>
+                            <li className={styles.li}>
+                                <Link
+                                    id="footer-link-pricing"
+                                    href={'/cheap-website-design-services'}
+                                    className={styles.link}>
+                                    تعرفه‌ها
+                                </Link>
+                            </li>
+                            <li className={styles.li}>
+                                <Link
+                                    id="footer-link-services"
+                                    href={'/services'}
+                                    className={styles.link}>
+                                    خدمات
+                                </Link>
+                            </li>
+                            <li className={styles.li}>
+                                <Link id="footer-link-home" href={'/'} className={styles.link}>
+                                    صفحه‌نخست
+                                </Link>
+                            </li>
                         </ul>
                     </article>
                 </section>

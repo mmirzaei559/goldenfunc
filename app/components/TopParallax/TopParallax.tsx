@@ -2,14 +2,11 @@ import styles from './TopParallax.module.css';
 
 export default function TopParallax() {
     return (
-        <section
-            role="img"
-            aria-label="photo by Trevor Bobyk on unsplash.com"
-            className={styles.topParallax}>
+        <section aria-label="photo by Trevor Bobyk on unsplash.com" className={styles.topParallax}>
             <div className={styles.wrapper}>
                 <article className={styles.article}>
                     <hgroup className={styles.hgroup}>
-                        <h3 className={styles.header}>جایی که چشم انداز شما محقق می شود</h3>
+                        <h1 className={styles.header}>جایی که چشم انداز شما محقق می شود</h1>
                         <bdi className={styles.boxContent}>
                             <div className={styles.logo}></div>
                             GoldenFunc یک تیم‌ با‌تجربه در توسعه نرم افزار و طراحی وب است. ما بهترین

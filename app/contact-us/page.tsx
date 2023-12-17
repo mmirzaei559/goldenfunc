@@ -269,9 +269,9 @@ export default function ContactUs() {
                         <h1 className={styles.h1}>
                             ارتباط با شما افتخار ماست و خوشحالیم که ما را انتخاب نموده‌اید
                         </h1>
-                        <h3 className={styles.h3}>
+                        <h2 className={styles.h3}>
                             لطفا فرم زیر را تکمیل فرمایید و منتظر تماس ما باشید
-                        </h3>
+                        </h2>
                     </header>
                     {(planSelected === 'basic' ||
                         planSelected === 'small-business' ||
@@ -293,6 +293,7 @@ export default function ContactUs() {
                                 <div className={styles.title}> :طرح انتخاب شده </div>
 
                                 <Image
+                                    loading="lazy"
                                     src="/contact-us/plan.svg"
                                     alt="plan image"
                                     width={50}
@@ -438,7 +439,7 @@ export default function ContactUs() {
                                                   : styles.invalidValue
                                           }
                                         `}>
-                                        مقدار قسمت <span className={styles.validPart}>سبز</span>{' '}
+                                        مقدار قسمت <span className={styles.validPart}>سبز</span>
                                         تصویر را به انگلیسی وارد کپچا نمایید
                                     </li>
                                 </ul>
@@ -450,6 +451,7 @@ export default function ContactUs() {
                                         <div className={styles.item}>
                                             {randomCaptcha && (
                                                 <Image
+                                                    loading="lazy"
                                                     className={styles.img}
                                                     src={`/captcha/${randomCaptcha?.pic}.JPG`}
                                                     alt="captcha code"
@@ -461,6 +463,7 @@ export default function ContactUs() {
                                         <div>
                                             <button disabled={loading ? true : false}>
                                                 <Image
+                                                    loading="lazy"
                                                     onClick={() => shuffle(captchasCount)}
                                                     className={styles.refresh}
                                                     src={`/captcha/refresh.svg`}

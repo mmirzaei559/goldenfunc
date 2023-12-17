@@ -8,10 +8,10 @@ export default function Aesthetics() {
                 <article className={styles.wrapper}>
                     <hgroup className={styles.textwrapper}>
                         <h1 className={styles.title}>زیبایی شناسی در طراحی وب مدرن</h1>
-                        <h3 className={styles.header}>
+                        <h2 className={styles.header}>
                             آیا به اهمیت زیبایی شناسی در طراحی یک وب سایت یا وب اپلیکیشن دقت
                             کرده‌اید؟
-                        </h3>
+                        </h2>
                         <p className={styles.description}>
                             <bdi>
                                 زیبایی شناسی در طراحی وب سایت به اصول اساسی در ظاهر بصری نرم افزار

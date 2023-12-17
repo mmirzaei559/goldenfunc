@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import styles from './Header.module.css';
 import HeaderTitle from '../HeaderTitle/HeaderTitle';
 import BackgroundSlideshow from '../BackgroundSlideshow/BackgroundSlideshow';

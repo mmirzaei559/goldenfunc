@@ -10,9 +10,9 @@ export default function Why() {
                         <h1 className={styles.title}>
                             چرا مشتریان ما بیش از یکبار ما را انتخاب می کنند؟
                         </h1>
-                        <h3 className={styles.header}>
+                        <h2 className={styles.header}>
                             بخاطر چهار اصل مهم که GoldenFunc بر آنها استوار است
-                        </h3>
+                        </h2>
                         <div className={styles.principles}>
                             <h1>
                                 <span className={styles.point}>کیفیت</span> همان تبلیغ است
@@ -30,6 +30,7 @@ export default function Why() {
                     </hgroup>
                     <div className={styles.imgsWrapper}>
                         <Image
+                            loading="lazy"
                             className={styles.img}
                             src="/why/customer.svg"
                             alt="customer image"
@@ -37,6 +38,7 @@ export default function Why() {
                             height={300}
                         />
                         <Image
+                            loading="lazy"
                             className={styles.img}
                             src="/why/quality.svg"
                             alt="quality image"
@@ -44,6 +46,7 @@ export default function Why() {
                             height={300}
                         />
                         <Image
+                            loading="lazy"
                             className={styles.img}
                             src="/why/responsibility.svg"
                             alt="responsibility image"
@@ -51,6 +54,7 @@ export default function Why() {
                             height={300}
                         />
                         <Image
+                            loading="lazy"
                             className={styles.img}
                             src="/why/schedule.svg"
                             alt="schedule image"

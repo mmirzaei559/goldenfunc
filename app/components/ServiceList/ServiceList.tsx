@@ -8,42 +8,42 @@ export default function ServiceList() {
         {
             id: 1,
             title: 'مالی',
-            iconAddress: '/services/finance.jpg',
+            iconAddress: '/services/finance.webp',
         },
         {
             id: 2,
             title: 'ERP',
-            iconAddress: '/services/erp.jpg',
+            iconAddress: '/services/erp.webp',
         },
         {
             id: 3,
             title: 'فروشگاهی',
-            iconAddress: '/services/eccomerc.jpg',
+            iconAddress: '/services/eccomerc.webp',
         },
         {
             id: 4,
             title: 'نمایشگاه آنلاین',
-            iconAddress: '/services/online-gallery.jpg',
+            iconAddress: '/services/online-gallery.webp',
         },
         {
             id: 5,
             title: 'نوبت‌دهی',
-            iconAddress: '/services/queue.jpg',
+            iconAddress: '/services/queue.webp',
         },
         {
             id: 6,
             title: 'آزمون',
-            iconAddress: '/services/testing.jpg',
+            iconAddress: '/services/testing.webp',
         },
         {
             id: 7,
             title: 'آموزشی',
-            iconAddress: '/services/education.jpg',
+            iconAddress: '/services/education.webp',
         },
         {
             id: 8,
             title: 'سامانه ابری',
-            iconAddress: '/services/cloud.jpg',
+            iconAddress: '/services/cloud.webp',
         },
     ];
 
@@ -67,6 +67,7 @@ export default function ServiceList() {
                         <div className={styles.wrapper}>
                             <Link className={styles.logo} href={'/services'}>
                                 <Image
+                                    loading="lazy"
                                     className={styles.img}
                                     src={'/services/show-more.svg'}
                                     alt="show more"

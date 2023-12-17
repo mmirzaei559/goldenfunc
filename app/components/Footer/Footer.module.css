@@ -25,7 +25,7 @@
     padding: 0.5rem 0;
 }
 .footer .copywrite {
-    color: #7a7a7a;
+    color: #aeb2ae;
     font-weight: 400;
     margin: 10px 0;
 }
@@ -38,7 +38,7 @@
     height: 100%;
     font-size: 1.2rem;
 }
-.footer .linkBox .link {
+.footer .linkBox .li {
     margin: 0.5rem 0;
 }
 .footer .linkBox .link:hover {

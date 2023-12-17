@@ -7,8 +7,8 @@ export default function DevelopmentProcess2() {
             <div id="developmentProcessContainer">
                 <div className={styles.wrapper}>
                     <hgroup className={styles.textwrapper}>
-                        <h3 className={styles.title}>روند توسعه نرم‌افزار</h3>
-                        <h1 className={styles.header}>فرآیند اجرایی سریع و آسان </h1>
+                        <h1 className={styles.title}>روند توسعه نرم‌افزار</h1>
+                        <h2 className={styles.header}>فرآیند اجرایی سریع و آسان </h2>
                         <p className={styles.description}>
                             هدف اصلی ما این است که با شناسایی فرصت‌های رشد و توسعه راه‌حل‌ها،
                             سیستم‌ها و ابزارهای دیجیتال سفارشی‌شده، برند شما را به جلو سوق دهیم.
@@ -26,117 +26,126 @@ export default function DevelopmentProcess2() {
                         <article className={styles.steps}>
                             <div className={styles.firstBox}>
                                 <Image
+                                    loading="lazy"
                                     className={styles.icon}
                                     src="/development-process/choice.svg"
                                     alt="choice icon"
                                     width={60}
                                     height={60}
                                 />
-                                <h3 className={styles.title}>انتخاب طرح</h3>
+                                <p className={styles.title}>انتخاب طرح</p>
                             </div>
                         </article>
 
                         <article className={styles.steps}>
                             <div className={styles.firstBox}>
                                 <Image
+                                    loading="lazy"
                                     className={styles.icon}
                                     src="/development-process/tech-talking.svg"
                                     alt="talking icon"
                                     width={60}
                                     height={60}
                                 />
-                                <h3 className={styles.title}>مشاوره فنی</h3>
+                                <p className={styles.title}>مشاوره فنی</p>
                             </div>
                         </article>
 
                         <article className={styles.steps}>
                             <div className={styles.firstBox}>
                                 <Image
+                                    loading="lazy"
                                     className={styles.icon}
                                     src="/development-process/contract.svg"
                                     alt="contract icon"
                                     width={60}
                                     height={60}
                                 />
-                                <h3 className={styles.title}>قرارداد</h3>
+                                <p className={styles.title}>قرارداد</p>
                             </div>
                         </article>
 
                         <article className={styles.steps}>
                             <div className={styles.firstBox}>
                                 <Image
+                                    loading="lazy"
                                     className={styles.icon}
                                     src="/development-process/research.svg"
                                     alt="research icon"
                                     width={60}
                                     height={60}
                                 />
-                                <h3 className={styles.title}>جمع آوری داده</h3>
+                                <p className={styles.title}>جمع آوری داده</p>
                             </div>
                         </article>
 
                         <article className={styles.steps}>
                             <div className={styles.firstBox}>
                                 <Image
+                                    loading="lazy"
                                     className={styles.icon}
                                     src="/development-process/design.svg"
                                     alt="design icon"
                                     width={60}
                                     height={60}
                                 />
-                                <h3 className={styles.title}>طراحی گرافیکی</h3>
+                                <p className={styles.title}>طراحی گرافیکی</p>
                             </div>
                         </article>
 
                         <article className={styles.steps}>
                             <div className={styles.firstBox}>
                                 <Image
+                                    loading="lazy"
                                     className={styles.icon}
                                     src="/development-process/programing.svg"
                                     alt="programing icon"
                                     width={60}
                                     height={60}
                                 />
-                                <h3 className={styles.title}>توسعه نرم‌افزار</h3>
+                                <p className={styles.title}>توسعه نرم‌افزار</p>
                             </div>
                         </article>
 
                         <article className={styles.steps}>
                             <div className={styles.firstBox}>
                                 <Image
+                                    loading="lazy"
                                     className={styles.icon}
                                     src="/development-process/testing.svg"
                                     alt="QA icon"
                                     width={60}
                                     height={60}
                                 />
-                                <h3 className={styles.title}>تضمین کیفیت</h3>
+                                <p className={styles.title}>تضمین کیفیت</p>
                             </div>
                         </article>
 
                         <article className={styles.steps}>
                             <div className={styles.firstBox}>
                                 <Image
+                                    loading="lazy"
                                     className={styles.icon}
                                     src="/development-process/launch.svg"
                                     alt="launch icon"
                                     width={60}
                                     height={60}
                                 />
-                                <h3 className={styles.title}>انتشار</h3>
+                                <p className={styles.title}>انتشار</p>
                             </div>
                         </article>
 
                         <article className={styles.steps}>
                             <div className={styles.firstBox}>
                                 <Image
+                                    loading="lazy"
                                     className={styles.icon}
                                     src="/development-process/support.svg"
                                     alt="support icon"
                                     width={60}
                                     height={60}
                                 />
-                                <h3 className={styles.title}>پشتیبانی</h3>
+                                <p className={styles.title}>پشتیبانی</p>
                             </div>
                         </article>
                     </section>

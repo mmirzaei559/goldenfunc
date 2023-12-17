@@ -11,7 +11,7 @@ interface IServiceItemProp {
 
 export default function ServiceItemDetail({ item }: IServiceItemProp) {
     return (
-        <article className={styles.ServiceItemDetail}>
+        <article className={styles.serviceItemDetail}>
             <div className={styles.detailsBox}>
                 <details className={styles.detail}>
                     <summary className={styles.summary}>{item.title}</summary>
@@ -20,6 +20,7 @@ export default function ServiceItemDetail({ item }: IServiceItemProp) {
             </div>
             <figure className={styles.figure}>
                 <Image
+                    loading="lazy"
                     className={styles.img}
                     src={item.iconAddress}
                     alt="serviceIcon"

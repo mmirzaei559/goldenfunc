@@ -1,6 +1,6 @@
 .topParallax {
     background-color: #25252b;
-    background-image: url(../../../public/top-parallax/parallax_l_size.jpg);
+    background-image: url(../../../public/top-parallax/parallax_l_size.webp);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: top;
@@ -63,7 +63,7 @@
     .topParallax {
         padding: 10px !important;
         padding: 10px !important;
-        background-image: url(../../../public/top-parallax/parallax_m_size.jpg);
+        background-image: url(../../../public/top-parallax/parallax_m_size.webp);
     }
     .topParallax .wrapper {
         display: flex !important;
@@ -86,7 +86,7 @@
         display: flex;
         flex-direction: column;
         justify-content: center;
-        background-image: url(../../../public/top-parallax/parallax_s_size.jpg);
+        background-image: url(../../../public/top-parallax/parallax_s_size.webp);
     }
 }
 

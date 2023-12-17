@@ -9,6 +9,7 @@ export default function AestheticsSlider() {
                     <div className={styles.imagesLine}>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/shapes.svg"
                                 alt="shapes icon"
@@ -19,6 +20,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/line.svg"
                                 alt="line icon"
@@ -29,6 +31,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/unity.svg"
                                 alt="unity icon"
@@ -39,6 +42,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/variety.svg"
                                 alt="variety icon"
@@ -49,6 +53,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/movement.svg"
                                 alt="movement icon"
@@ -59,6 +64,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/flexibility.svg"
                                 alt="flexibility icon"
@@ -71,6 +77,7 @@ export default function AestheticsSlider() {
                     <div className={styles.imagesLine}>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/pattern.svg"
                                 alt="pattern icon"
@@ -81,6 +88,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/rhythm.svg"
                                 alt="rhythm icon"
@@ -91,6 +99,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/proportion.svg"
                                 alt="proportion icon"
@@ -101,6 +110,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/emphasis.svg"
                                 alt="emphasis icon"
@@ -111,6 +121,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/spacing.svg"
                                 alt="spacing icon"
@@ -121,6 +132,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/color.svg"
                                 alt="color icon"
@@ -133,6 +145,7 @@ export default function AestheticsSlider() {
                     <div className={styles.imagesLine}>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/balance.svg"
                                 alt="balance icon"
@@ -143,6 +156,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/proximity.svg"
                                 alt="proximity icon"
@@ -153,6 +167,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/repetition.svg"
                                 alt="repetition icon"
@@ -163,6 +178,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/contrast.svg"
                                 alt="contrast icon"
@@ -173,6 +189,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/visual_hierarchy.svg"
                                 alt="visual hierarchy icon"
@@ -183,6 +200,7 @@ export default function AestheticsSlider() {
                         </div>
                         <div className={styles.box}>
                             <Image
+                                loading="lazy"
                                 className={styles.icon}
                                 src="/aestheticsSlider/alignment.svg"
                                 alt="alignment icon"

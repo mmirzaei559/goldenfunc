@@ -31,15 +31,6 @@ export const metadata: Metadata = {
         creator: '@goldenfunc1',
         images: ['https://twitter.com/goldenfunc1/photo'],
     },
-    openGraph: {
-        title: 'GoldenFunc',
-        description:
-            'Website Development Company. Full-stack Web Agency With Highly Experienced React.js Developers, java Developers, Coders, SEO experts &amp; Designers',
-        url: 'https://GoldenFunc.com',
-        siteName: 'GoldenFunc : Professional Web Design Agency - شرکت طراحی سایت',
-        locale: 'fa_IR',
-        type: 'website',
-    },
     alternates: {
         canonical: 'https://GoldenFunc.com',
     },

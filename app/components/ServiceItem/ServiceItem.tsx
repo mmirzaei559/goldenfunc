@@ -12,6 +12,7 @@ export default function ServiceItem({ item }: IServiceItemProp) {
     return (
         <figure className={styles.ServiceItem}>
             <Image
+                loading="lazy"
                 className={styles.img}
                 src={item.iconAddress}
                 alt="serviceIcon"

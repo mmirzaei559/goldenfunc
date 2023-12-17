@@ -9,6 +9,7 @@ export default function Navbar() {
                 <section className={styles.wrapper}>
                     <Link className={styles.logo} href={'/'}>
                         <Image
+                            loading="lazy"
                             className={styles.img}
                             src="/logo/logo.svg"
                             alt="start"
@@ -18,21 +19,29 @@ export default function Navbar() {
                     </Link>
 
                     <ul className={styles.navBarLinkBox}>
-                        <Link id="contactUs" href={'/contact-us'} className={styles.link}>
-                            تماس‌با‌ما
-                        </Link>
-                        <Link
-                            id="pricing"
-                            href={'/cheap-website-design-services'}
-                            className={styles.link}>
-                            تعرفه‌ها
-                        </Link>
-                        <Link id="services" href={'/services'} className={styles.link}>
-                            خدمات
-                        </Link>
-                        <Link id="home" href={'/'} className={styles.link}>
-                            صفحه‌نخست
-                        </Link>
+                        <li>
+                            <Link id="contactUs" href={'/contact-us'} className={styles.link}>
+                                تماس‌با‌ما
+                            </Link>
+                        </li>
+                        <li>
+                            <Link
+                                id="pricing"
+                                href={'/cheap-website-design-services'}
+                                className={styles.link}>
+                                تعرفه‌ها
+                            </Link>
+                        </li>
+                        <li>
+                            <Link id="services" href={'/services'} className={styles.link}>
+                                خدمات
+                            </Link>
+                        </li>
+                        <li>
+                            <Link id="home" href={'/'} className={styles.link}>
+                                صفحه‌نخست
+                            </Link>
+                        </li>
                     </ul>
                 </section>
             </div>

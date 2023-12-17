@@ -7,16 +7,16 @@ export default function cheapWebsiteDesignServices() {
             <div id="cheapWebsiteDesignServicesContainer">
                 <header className={styles.header}>
                     <h1 className={styles.h1}> طراحی وب سایت فقط با 45 میلیون تومن</h1>
-                    <h3 className={styles.h3}>
+                    <h2 className={styles.h3}>
                         بدون استفاده از قالب آماده و توسعه یونیک و اختصاصی تمام طرح‌ها
-                    </h3>
-                    <h5 className={styles.h5}>
+                    </h2>
+                    <h3 className={styles.h5}>
                         Mobile Friendly | Edge of Knowledge | SEO Friendly
-                    </h5>
+                    </h3>
                 </header>
                 <div className={styles.cards}>
                     <div className={styles.card}>
-                        <h3 className={styles.cardHeader}>طرح پایه</h3>
+                        <h1 className={styles.cardHeader}>طرح پایه</h1>
                         <div className={styles.price}>
                             45,000,000
                             <sup className={styles.sup}>T</sup>
@@ -66,7 +66,7 @@ export default function cheapWebsiteDesignServices() {
                     </div>
 
                     <div className={styles.card}>
-                        <h3 className={styles.cardHeader}>طرح تجاری کوچک</h3>
+                        <h1 className={styles.cardHeader}>طرح تجاری کوچک</h1>
                         <div className={styles.price}>
                             75,000,000
                             <sup className={styles.sup}>T</sup>
@@ -115,7 +115,7 @@ export default function cheapWebsiteDesignServices() {
                         </Link>
                     </div>
                     <div className={styles.card}>
-                        <h3 className={styles.cardHeader}>طرح تجاری متوسط</h3>
+                        <h1 className={styles.cardHeader}>طرح تجاری متوسط</h1>
                         <div className={styles.price}>
                             95,000,000
                             <sup className={styles.sup}>T</sup>
@@ -170,7 +170,7 @@ export default function cheapWebsiteDesignServices() {
                         </Link>
                     </div>
                     <div className={styles.card}>
-                        <h3 className={styles.cardHeader}>طرح تجاری بزرگ</h3>
+                        <h1 className={styles.cardHeader}>طرح تجاری بزرگ</h1>
                         <div className={styles.price}>
                             125,000,000
                             <sup className={styles.sup}>T</sup>

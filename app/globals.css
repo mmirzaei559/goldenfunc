@@ -1,15 +1,5 @@
 @tailwind base;
-@tailwind components;
-@tailwind utilities;
 
-:root {
-    --rem: 16;
-}
-
-@media (prefers-color-scheme: dark) {
-    :root {
-    }
-}
 html {
     scroll-behavior: smooth;
 }
