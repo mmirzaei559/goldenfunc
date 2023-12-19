@@ -1,5 +1,12 @@
+import { Metadata } from 'next';
 import Link from 'next/link';
 import styles from './cheapWebsiteDesignServices.module.css';
+
+export const metadata: Metadata = {
+    alternates: {
+        canonical: 'https://www.goldenfunc.com/cheap-website-design-services',
+    },
+};
 
 export default function cheapWebsiteDesignServices() {
     return (

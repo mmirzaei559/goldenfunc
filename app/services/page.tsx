@@ -1,7 +1,13 @@
-import Link from 'next/link';
+import { Metadata } from 'next';
 import styles from './services.module.css';
 import SquareBox from '../components/SquareBox/SquareBox';
 import ServiceItemDetail from '../components/ServiceItemDetail/ServiceItemDetail';
+
+export const metadata: Metadata = {
+    alternates: {
+        canonical: 'https://www.goldenfunc.com/services',
+    },
+};
 
 export default function Services() {
     const items = [

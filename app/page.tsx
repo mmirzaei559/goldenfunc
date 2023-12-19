@@ -7,6 +7,13 @@ import DevelopmentProcess from './components/DevelopmentProcess/DevelopmentProce
 import SepratorLines from './components/SepratorLines/SepratorLines';
 import Aesthetics from './components/Aesthetics/Aesthetics';
 import Why from './components/Why/Why';
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    alternates: {
+        canonical: 'https://www.goldenfunc.com',
+    },
+};
 
 export default function Home() {
     return (
