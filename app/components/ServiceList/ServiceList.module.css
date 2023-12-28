@@ -1,13 +1,18 @@
 .serviceList {
     display: flex;
     justify-content: center;
+    color: #3574b8;
+    background: white;
+
+    /* display: flex;
+    justify-content: center;
     color: #ffdc79;
     background: linear-gradient(
         0deg,
         rgb(37 37 43) 0%,
         rgba(32, 32, 71, 1) 5%,
         rgb(53 184 153) 100%
-    );
+    ); */
 }
 .serviceList .wrapper {
     width: 100%;

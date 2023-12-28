@@ -35,14 +35,14 @@
         padding: 10px;
     }
     .aesthetics .wrapper .textwrapper .title {
-        font-size: 1rem;
+        font-size: 1.3rem;
         margin: 30px 0 20px;
     }
     .aesthetics .wrapper .textwrapper .header {
-        font-size: 0.9rem;
+        font-size: 1.3rem;
     }
     .aesthetics .wrapper .textwrapper .description {
-        font-size: 0.7rem;
+        font-size: 1rem;
     }
     .aesthetics .wrapper .textwrapper .description.second {
         display: none;

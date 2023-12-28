@@ -461,7 +461,10 @@ export default function ContactUs() {
                                             )}
                                         </div>
                                         <div>
-                                            <button disabled={loading ? true : false}>
+                                            <button
+                                                aria-label="refresh"
+                                                aria-labelledby="captcha"
+                                                disabled={loading ? true : false}>
                                                 <Image
                                                     loading="lazy"
                                                     onClick={() => shuffle(captchasCount)}
@@ -500,6 +503,8 @@ export default function ContactUs() {
                                 </div>
                                 <div className={styles.buttonBox}>
                                     <button
+                                        aria-label="submit"
+                                        aria-labelledby="form submit"
                                         disabled={loading ? true : false}
                                         type="submit"
                                         className={styles.submitButton}>

@@ -15,7 +15,7 @@ export default function ServiceItem({ item }: IServiceItemProp) {
                 loading="lazy"
                 className={styles.img}
                 src={item.iconAddress}
-                alt="serviceIcon"
+                alt={item.title}
                 width={200}
                 height={200}
             />

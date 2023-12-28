@@ -76,7 +76,7 @@
         padding: 0 !important;
     }
     .hgroup .boxContent {
-        font-size: 0.7rem !important;
+        font-size: 1rem !important;
     }
 }
 
@@ -109,7 +109,7 @@
     }
     .hgroup .header {
         padding: 15px 0;
-        font-size: 0.7rem;
+        font-size: 1rem;
     }
     .hgroup .boxContent {
         font-size: 0.6rem;

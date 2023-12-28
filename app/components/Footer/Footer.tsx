@@ -7,18 +7,18 @@ export default function Footer() {
         <footer className={styles.footer}>
             <div id="footerContainer">
                 <section className={styles.wrapper}>
-                    <article className={styles.article}>
+                    <article className={styles.article} title="GoldenFunc Web Design Agency">
                         <Image
                             loading="lazy"
                             className={styles.logo}
                             src="/logo/logo.svg"
-                            alt="logo"
+                            alt="goldenfunc"
                             width={60}
                             height={60}
                         />
                         <h1 className={styles.title}>Creating professional websites accessible</h1>
-                        <small className={styles.copywrite}>
-                            &copy;<time>2023</time> GoldenFunc and our respective clients.
+                        <small title="copyright" className={styles.copyright}>
+                            &copy;<time>2024</time> GoldenFunc and our respective clients.
                         </small>
                     </article>
                     <article>

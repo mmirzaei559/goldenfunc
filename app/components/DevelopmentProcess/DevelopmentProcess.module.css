@@ -81,10 +81,10 @@
         margin: 30px 0;
     }
     .developmentProcess .wrapper .textwrapper .header {
-        font-size: 0.9rem;
+        font-size: 1rem;
     }
     .developmentProcess .wrapper .textwrapper .description {
-        font-size: 0.7rem;
+        font-size: 1rem;
     }
     .developmentProcess .stepsWrapper {
         flex-wrap: wrap;

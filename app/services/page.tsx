@@ -4,6 +4,7 @@ import SquareBox from '../components/SquareBox/SquareBox';
 import ServiceItemDetail from '../components/ServiceItemDetail/ServiceItemDetail';
 
 export const metadata: Metadata = {
+    title: 'خدمات - GoldenFunc Web Design Agency - آژانس طراحی سایت گلدن فانک',
     alternates: {
         canonical: 'https://www.goldenfunc.com/services',
     },

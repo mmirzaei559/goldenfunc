@@ -12,7 +12,7 @@ export default function Navbar() {
                             loading="lazy"
                             className={styles.img}
                             src="/logo/logo.svg"
-                            alt="start"
+                            alt="goldenfunc"
                             width={60}
                             height={60}
                         />

@@ -24,7 +24,7 @@
     text-decoration: none;
     padding: 0.5rem 0;
 }
-.footer .copywrite {
+.footer .copyright {
     color: #aeb2ae;
     font-weight: 400;
     margin: 10px 0;
@@ -57,12 +57,12 @@
         height: 50px;
     }
     .footer .title {
-        font-size: 0.8rem;
+        font-size: 1rem;
     }
-    .footer .copywrite {
+    .footer .copyright {
         font-size: 0.5rem;
     }
     .footer .linkBox {
-        font-size: 0.7rem;
+        font-size: 1rem;
     }
 }
