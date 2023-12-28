@@ -4,9 +4,9 @@ import './globals.css';
 import Navbar from './components/Navbar/Navbar';
 import Footer from './components/Footer/Footer';
 export const metadata: Metadata = {
-    title: 'Web Design Agency - goldenfunc - آژانس طراحی سایت گلدن فانک',
+    title: 'تماس‌ با ما- GoldenFunc Web Design Agency - آژانس طراحی سایت گلدن فانک',
     alternates: {
-        canonical: 'https://www.goldenfunc.com/Contact-us',
+        canonical: 'https://www.goldenfunc.com/contact-us',
     },
     description:
         'Web Design and Development Agency. Full-stack Web Agency With Highly Experienced React.js Developers, java Developers, Coders, SEO experts &amp; Designers, شرکت طراحی سایت طراحی وب اپلیکیشن طراحی فرم ساز طراحی فروشگاه طراحی وب سایت ، طراحی وب سایت ارزان، طراحی سایت ارزان ، طراحی سایت فوری ، طراحی سایت حرفه ای',

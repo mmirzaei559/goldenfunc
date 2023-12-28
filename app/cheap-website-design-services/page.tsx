@@ -3,6 +3,7 @@ import Link from 'next/link';
 import styles from './cheapWebsiteDesignServices.module.css';
 
 export const metadata: Metadata = {
+    title: 'تعرفه‌ها - GoldenFunc Web Design Agency - آژانس طراحی سایت گلدن فانک',
     alternates: {
         canonical: 'https://www.goldenfunc.com/cheap-website-design-services',
     },

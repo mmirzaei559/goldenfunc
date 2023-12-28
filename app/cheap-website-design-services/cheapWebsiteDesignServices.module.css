@@ -1,5 +1,5 @@
 .cheapWebsiteDesignServices {
-    background: linear-gradient(1deg, #25252b 0%, rgb(37 37 43) 7%, rgb(255 229 148 / 87%) 100%);
+    /* background: linear-gradient(1deg, #25252b 0%, rgb(37 37 43) 7%, rgb(255 229 148 / 87%) 100%); */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -109,20 +109,18 @@
     border-color: honeydew;
 }
 
-@media screen and (min-width: 320px) and (max-width: 424px) {
-    .header .h1 {
-        font-size: 4vw;
-    }
-    .header .h3 {
-        font-size: 2.5vw;
-    }
-}
 @media screen and (min-width: 320px) and (max-width: 768px) {
+    .header .h1,
+    .header .h3,
+    .header .h5 {
+        font-size: 1rem;
+        text-align: center;
+    }
     .card {
         width: 100%;
     }
     .h5 {
-        font-size: 0.7rem;
+        font-size: 1rem;
     }
 }
 @media screen and (min-width: 769px) and (max-width: 1199px) {

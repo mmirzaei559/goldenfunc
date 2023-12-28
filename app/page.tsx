@@ -10,6 +10,7 @@ import Why from './components/Why/Why';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
+    title: 'GoldenFunc Web Design Agency - آژانس طراحی سایت گلدن فانک',
     alternates: {
         canonical: 'https://www.goldenfunc.com',
     },
