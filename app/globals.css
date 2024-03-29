@@ -15,18 +15,21 @@ body .container {
     position: relative;
     width: 100%;
     align-items: center;
+    font-size: 1rem;
 }
 
 body > main {
     width: 100%;
     display: flex;
     justify-content: center;
+    flex-direction: column;
 }
 
 /* REPONSIVE */
 @media screen and (min-width: 320px) and (max-width: 768px) {
     #navContainer,
     #headerContainer,
+    #statisticsContainer,
     #serviceListContainer,
     #developmentProcessContainer,
     #aestheticsContainer,
@@ -41,6 +44,7 @@ body > main {
 @media screen and (min-width: 769px) and (max-width: 1023px) {
     #navContainer,
     #headerContainer,
+    #statisticsContainer,
     #serviceListContainer,
     #developmentProcessContainer,
     #aestheticsContainer,
@@ -55,6 +59,7 @@ body > main {
 @media screen and (min-width: 1024px) and (max-width: 1199px) {
     #navContainer,
     #headerContainer,
+    #statisticsContainer,
     #serviceListContainer,
     #developmentProcessContainer,
     #aestheticsContainer,
@@ -70,6 +75,7 @@ body > main {
 @media screen and (min-width: 1200px) and (max-width: 1439px) {
     #navContainer,
     #headerContainer,
+    #statisticsContainer,
     #serviceListContainer,
     #developmentProcessContainer,
     #aestheticsContainer,
@@ -84,6 +90,7 @@ body > main {
 @media screen and (min-width: 1440px) and (max-width: 1535px) {
     #navContainer,
     #headerContainer,
+    #statisticsContainer,
     #serviceListContainer,
     #developmentProcessContainer,
     #aestheticsContainer,
@@ -98,6 +105,7 @@ body > main {
 @media screen and (min-width: 1536px) and (max-width: 1679px) {
     #navContainer,
     #headerContainer,
+    #statisticsContainer,
     #serviceListContainer,
     #developmentProcessContainer,
     #aestheticsContainer,
@@ -112,6 +120,7 @@ body > main {
 @media screen and (min-width: 1680px) and (max-width: 1919px) {
     #navContainer,
     #headerContainer,
+    #statisticsContainer,
     #serviceListContainer,
     #developmentProcessContainer,
     #aestheticsContainer,
@@ -126,6 +135,7 @@ body > main {
 @media screen and (min-width: 1920px) and (max-width: 2303px) {
     #navContainer,
     #headerContainer,
+    #statisticsContainer,
     #serviceListContainer,
     #developmentProcessContainer,
     #aestheticsContainer,
@@ -140,6 +150,7 @@ body > main {
 @media (min-width: 2304px) {
     #navContainer,
     #headerContainer,
+    #statisticsContainer,
     #serviceListContainer,
     #developmentProcessContainer,
     #aestheticsContainer,

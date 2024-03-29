@@ -5,6 +5,7 @@
     justify-content: center;
     align-items: center;
     width: 70%;
+    animation: title-size 15s linear infinite alternate;
 }
 
 .titleWrapp {
@@ -97,9 +98,19 @@
 .titleWrapp .box:nth-child(18) {
     animation: fade-in 6.5s 6s forwards linear 2;
 }
-.titleWrapp .box:last-of-type {
+.titleWrapp .attentionBox {
     color: #fff;
     font-weight: 700;
+}
+
+@keyframes title-size {
+    0% {
+        transform: scale(0.8);
+        
+    }
+    100% {
+        transform: scale(1.2);
+    }
 }
 
 @keyframes fade-in {

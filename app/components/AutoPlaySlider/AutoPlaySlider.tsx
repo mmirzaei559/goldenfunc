@@ -47,6 +47,8 @@ export default function AutoPlaySlider() {
         <section className={styles.autoPlaySlider}>
             <div className={styles.wrapper}>
                 <div className={styles.wrapperImages}>
+                    {/* -------------------line1------------------------- */}
+
                     <div className={styles.imagesLine}>
                         <Link href="https://angular.io/" passHref={true}>
                             <div
@@ -219,7 +221,7 @@ export default function AutoPlaySlider() {
                             </div>
                         </Link>
 
-                        <Link href="https://www.djangoproject.com/" passHref={true}>
+                        {/* <Link href="https://www.djangoproject.com/" passHref={true}>
                             <div
                                 className={styles.line}
                                 style={{ backgroundImage: `url(${dj.src})` }}>
@@ -227,7 +229,7 @@ export default function AutoPlaySlider() {
                                     className={styles.img}
                                     style={{ backgroundImage: `url(${dj.src})` }}></div>
                             </div>
-                        </Link>
+                        </Link> */}
                     </div>
 
                     {/* -------------------line2------------------------- */}
@@ -395,25 +397,6 @@ export default function AutoPlaySlider() {
                                 <div
                                     className={styles.img}
                                     style={{ backgroundImage: `url(${css.src})` }}></div>
-                            </div>
-                        </Link>
-                        <Link href="https://www.ansible.com/" passHref={true}>
-                            <div
-                                className={styles.line}
-                                style={{ backgroundImage: `url(${ans.src})` }}>
-                                <div
-                                    className={styles.img}
-                                    style={{ backgroundImage: `url(${ans.src})` }}></div>
-                            </div>
-                        </Link>
-
-                        <Link href="https://www.elastic.co/" passHref={true}>
-                            <div
-                                className={styles.line}
-                                style={{ backgroundImage: `url(${elas.src})` }}>
-                                <div
-                                    className={styles.img}
-                                    style={{ backgroundImage: `url(${elas.src})` }}></div>
                             </div>
                         </Link>
                     </div>

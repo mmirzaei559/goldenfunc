@@ -2,48 +2,81 @@ import Image from 'next/image';
 import styles from './ServiceList.module.css';
 import ServiceItem from '../ServiceItem/ServiceItem';
 import Link from 'next/link';
+import ServiceCard from '../ServiceCard/ServiceCard';
 
 export default function ServiceList() {
     const items = [
         {
             id: 1,
-            title: 'مالی',
+            title: 'FINANCE SOLUTIONS',
             iconAddress: '/services/finance.webp',
+            color: '#1c90ef',
+            description:
+                'Financial solution is the generic term commonly used to reference financial products and services. More specifically, the concept encompasses all services related to moving money, thus optimizing management of finance and business.',
+            famousName1: 'XERO',
+            famousLink1: 'https://www.xero.com/us/',
+            famousName2: 'ZOHO',
+            famousLink2: 'https://www.zoho.com/uk/financeplus/',
         },
         {
             id: 2,
             title: 'ERP',
             iconAddress: '/services/erp.webp',
+            color: '#5565f4',
+            description:
+                'Enterprise resource planning (ERP) is a software system that helps you run your entire business, supporting automation and processes in finance, human resources, manufacturing, supply chain, services, procurement, and more.',
+            famousName1: 'ODOO',
+            famousLink1: 'https://www.odoo.com/',
+            famousName2: 'SAP',
+            famousLink2: 'https://www.sap.com/',
         },
         {
             id: 3,
-            title: 'فروشگاهی',
-            iconAddress: '/services/eccomerc.webp',
+            title: 'E-COMMERCE SOLUTIONS',
+            iconAddress: '/services/e-commerce.webp',
+            color: '#26d3ba',
+            description:
+                'E-commerce solutions refer to a set of software and technology tools that help businesses sell products and services online. These solutions typically include a website or online storefront, a shopping cart, payment processing systems, and inventory management tools',
+            famousName1: 'SHOPIFY',
+            famousLink1: 'https://www.shopify.com/',
+            famousName2: 'WIX',
+            famousLink2: 'https://www.wix.com/ecommerce/website',
         },
         {
             id: 4,
-            title: 'نمایشگاه آنلاین',
+            title: 'ONLINE-GALLERY',
             iconAddress: '/services/online-gallery.webp',
+            color: '#52d78b',
+            description:
+                'An online art gallery is a website that display artworks. Usually, the online gallery is run as a business, with the purpose of displaying the artwork being to promote it to potential buyers. Other variations include: An online art market for collectors also known as an online secondary market.',
+            famousName1: 'BLUE THUMB',
+            famousLink1: 'https://bluethumb.com.au/',
+            famousName2: 'U GALLERY',
+            famousLink2: 'https://www.ugallery.com/',
         },
         {
             id: 5,
-            title: 'نوبت‌دهی',
+            title: 'QUEUE',
             iconAddress: '/services/queue.webp',
+            color: '#3bd3cb',
+            description:
+                'A virtual queue is a customer journey management solution that lets businesses digitally alter their lineups. This technology also allows them to control the whole process from end to end. It also allows customers to wait to receive products and services on their phones rather than in long, arduous lineups.',
+            famousName1: 'Q LESS',
+            famousLink1: 'https://qless.com/',
+            famousName2: 'Q MATIC',
+            famousLink2: 'https://www.qmatic.com/solutions/virtual-queuing-system',
         },
         {
             id: 6,
-            title: 'آزمون',
+            title: 'TESTING',
             iconAddress: '/services/testing.webp',
-        },
-        {
-            id: 7,
-            title: 'آموزشی',
-            iconAddress: '/services/education.webp',
-        },
-        {
-            id: 8,
-            title: 'سامانه ابری',
-            iconAddress: '/services/cloud.webp',
+            color: '#ecdb59',
+            description:
+                'Online tests can be used for diagnostic, formative or summative purposes, providing a wide variety of question types, including multiple-choice, gap-fill, interactive and short-answer questions.',
+            famousName1: 'EXAM ONLINE',
+            famousLink1: 'https://examonline.in',
+            famousName2: 'SMOWL',
+            famousLink2: 'https://smowl.net/en/',
         },
     ];
 
@@ -59,7 +92,7 @@ export default function ServiceList() {
 
                     <div id="serviceListItemsWrapper" className={styles.itemsWrapper}>
                         {items.map((i) => {
-                            return <ServiceItem key={i.id} item={i} />;
+                            return <ServiceCard key={i.id} item={i} />;
                         })}
                     </div>
 

@@ -1,18 +1,8 @@
 .serviceList {
     display: flex;
     justify-content: center;
-    color: #3574b8;
-    background: white;
-
-    /* display: flex;
-    justify-content: center;
-    color: #ffdc79;
-    background: linear-gradient(
-        0deg,
-        rgb(37 37 43) 0%,
-        rgba(32, 32, 71, 1) 5%,
-        rgb(53 184 153) 100%
-    ); */
+    background: linear-gradient(180deg, #0f1445 0%, rgba(32, 32, 71, 1) 7%, #492d40 100%);
+    color: #ff8a35;
 }
 .serviceList .wrapper {
     width: 100%;
@@ -20,6 +10,7 @@
     flex-direction: column;
 }
 .serviceList .wrapper .header {
+    color: #eef0f5;
     text-align: center;
     font-size: 2rem;
     padding: 88px 0 55px 0;
@@ -27,7 +18,8 @@
 
 .itemsWrapper {
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
+    gap: 0.5rem;
     width: 100%;
     flex-wrap: wrap;
     margin-bottom: 44px;

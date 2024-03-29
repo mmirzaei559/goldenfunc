@@ -32,14 +32,6 @@ export default function Why() {
                         <Image
                             loading="lazy"
                             className={styles.img}
-                            src="/why/customer.svg"
-                            alt="customer image"
-                            width={300}
-                            height={300}
-                        />
-                        <Image
-                            loading="lazy"
-                            className={styles.img}
                             src="/why/quality.svg"
                             alt="quality image"
                             width={300}
@@ -48,16 +40,25 @@ export default function Why() {
                         <Image
                             loading="lazy"
                             className={styles.img}
-                            src="/why/responsibility.svg"
-                            alt="responsibility image"
+                            src="/why/schedule.svg"
+                            alt="schedule image"
                             width={300}
                             height={300}
                         />
                         <Image
                             loading="lazy"
                             className={styles.img}
-                            src="/why/schedule.svg"
-                            alt="schedule image"
+                            src="/why/customer.svg"
+                            alt="customer image"
+                            width={300}
+                            height={300}
+                        />
+
+                        <Image
+                            loading="lazy"
+                            className={styles.img}
+                            src="/why/responsibility.svg"
+                            alt="responsibility image"
                             width={300}
                             height={300}
                         />

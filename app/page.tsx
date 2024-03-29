@@ -4,9 +4,10 @@ import AutoPlaySlider from './components/AutoPlaySlider/AutoPlaySlider';
 import ServiceList from './components/ServiceList/ServiceList';
 import TopParallax from './components/TopParallax/TopParallax';
 import DevelopmentProcess from './components/DevelopmentProcess/DevelopmentProcess';
-import SepratorLines from './components/SepratorLines/SepratorLines';
+import SeparatorLines from './components/SeparatorLines/SeparatorLines';
 import Aesthetics from './components/Aesthetics/Aesthetics';
 import Why from './components/Why/Why';
+import Statistics from './components/Statistics/Statistics';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -18,15 +19,16 @@ export const metadata: Metadata = {
 
 export default function Home() {
     return (
-        <section>
+        <>
             <Header />
-            <AutoPlaySlider />
+            <Statistics />
             <TopParallax />
-            <Aesthetics />
-            <Why />
+            <AutoPlaySlider />
             <ServiceList />
+            <Why />
+            <Aesthetics />
             <DevelopmentProcess />
-            <SepratorLines />
-        </section>
+            <SeparatorLines />
+        </>
     );
 }

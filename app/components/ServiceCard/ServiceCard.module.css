@@ -1,0 +1,106 @@
+.wrapper {
+    width: 32.5%;
+    height: 460px;
+}
+.serviceCard {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+.serviceCard .image {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.serviceCard .image .imgBox {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+    height: 100%;
+}
+.serviceCard .image .imgBox .title {
+    padding: 2rem;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+.serviceCard .image .img {
+    width: 100%;
+    height: 70%;
+    transition: 0.5s;
+}
+.serviceCard:hover .image .img {
+    opacity: 0.5;
+    /* transform: translateX(30%); */
+}
+.serviceCard .details {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70%;
+    background: #25252bad;
+    transition: 0.5s;
+    transform-origin: left;
+    transform: perspective(2000px) rotateY(-90deg);
+}
+.serviceCard:hover .details {
+    transform: perspective(2000px) rotateY(0deg);
+}
+.serviceCard .details .center {
+    padding: 20px;
+    text-align: center;
+    background: #fff;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.serviceCard .details .center h1 {
+    margin: 0;
+    padding: 0;
+    color: #ff3636;
+    line-height: 20px;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+.serviceCard .details .center h1 span {
+    font-size: 14px;
+    color: #262626;
+}
+.serviceCard .details .center p {
+    margin: 10px 0;
+    padding: 0;
+    color: #262626;
+}
+.serviceCard .details .center ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.2rem;
+}
+.serviceCard .details .center ul li {
+    list-style: none;
+    margin: 0 5px;
+    float: left;
+    width: 50%;
+}
+.serviceCard .details .center ul li a {
+    display: block;
+    background: #262626;
+    color: #fff;
+    line-height: 30px;
+    text-align: center;
+}
+.serviceCard .details .center ul li a:hover {
+    background: #ff3636;
+}
+@media screen and (min-width: 500px) and (max-width: 1023px) {
+    .wrapper {
+        width: 49%;
+    }
+}
+@media screen and (min-width: 320px) and (max-width: 499px) {
+    .wrapper {
+        width: 100%;
+    }
+}

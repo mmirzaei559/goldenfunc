@@ -17,10 +17,10 @@
     width: 100%;
     display: flex;
     justify-content: space-between;
-    animation-iteration-count: infinite;
+    /* animation-iteration-count: infinite;
     animation-direction: alternate-reverse;
     animation-duration: 20s;
-    animation-name: aesthetics;
+    animation-name: aesthetics; */
 }
 
 .imagesLine .box {
@@ -40,68 +40,68 @@
     text-align: center;
 }
 
-@keyframes aesthetics {
+/* @keyframes aesthetics {
     0% {
-        transform: translateY(-10%);
+        transform: translateY(-6%);
     }
     5% {
-        transform: translateY(-5%);
-    }
-    10% {
-        transform: translateY(0%);
-    }
-    15% {
-        transform: translateY(1%);
-    }
-    20% {
-        transform: translateY(2%);
-    }
-    25% {
-        transform: translateY(3%);
-    }
-    30% {
-        transform: translateY(4%);
-    }
-    35% {
-        transform: translateY(5%);
-    }
-    40% {
-        transform: translateY(6%);
-    }
-    45% {
-        transform: translateY(7%);
-    }
-    50% {
-        transform: translateY(8%);
-    }
-    55% {
-        transform: translateY(9%);
-    }
-    65% {
-        transform: translateY(10%);
-    }
-    70% {
-        transform: translateY(0٪);
-    }
-    75% {
         transform: translateY(-1%);
     }
+    10% {
+        transform: translateY(3%);
+    }
+    15% {
+        transform: translateY(6%);
+    }
+    20% {
+        transform: translateY(9%);
+    }
+    25% {
+        transform: translateY(12%);
+    }
+    30% {
+        transform: translateX(1%);
+    }
+    35% {
+        transform: translateY(18%);
+    }
+    40% {
+        transform: translateX(-1%);
+    }
+    45% {
+        transform: translateY(30%);
+    }
+    50% {
+        transform: translateX(1%);
+    }
+    55% {
+        transform: translateY(18%);
+    }
+    65% {
+        transform: translateX(-1%);
+    }
+    70% {
+        transform: translateY(12٪);
+    }
+    75% {
+        transform: translateY(9%);
+    }
     80% {
-        transform: translateY(-2%);
+        transform: translateY(6%);
     }
     85% {
-        transform: translateY(-3%);
+        transform: translateY(3%);
     }
     90% {
-        transform: translateY(-4%);
+        transform: translateY(-0%);
     }
     95% {
-        transform: translateY(-5%);
+        transform: translateY(-3%);
     }
     100% {
         transform: translateY(-6%);
     }
-}
+} */
 
 @media screen and (min-width: 320px) and (max-width: 768px) {
     .aestheticsSlider {

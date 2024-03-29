@@ -14,7 +14,7 @@ export default function HeaderTitle() {
                     <h1 className={styles.box}>&nbsp;است،&nbsp;</h1>
                     <h1 className={styles.box}>تیمی خلاق و باتجربه</h1>
                     <h1 className={styles.box}>&nbsp;در طراحی&nbsp;</h1>
-                    <h1 className={styles.box}>&nbsp;وب اپلیکیشن های&nbsp;</h1>
+                    <h1 className={styles.box}>وب اپلیکیشن های&nbsp;</h1>
                     <h1 className={styles.box}>مدیریتی، حسابداری،</h1>
                     <h1 className={styles.box}> </h1>
                     <h1 className={styles.box}>&nbsp;خرید بلیط آنلاین،&nbsp;</h1>
@@ -22,10 +22,9 @@ export default function HeaderTitle() {
                     <h1 className={styles.box}>&nbsp;خدمات آنلاین،&nbsp;</h1>
                     <h1 className={styles.box}>وبلاگ</h1>
                     <h1 className={styles.box}>&nbsp;و&nbsp;هرآنچه&nbsp;</h1>
-                    <h1 className={styles.box}>&nbsp;در دنیای توسعه نرم‌افزارهای تحت وب &nbsp;</h1>
-
-                    <h1 className={styles.box}> </h1>
-                    <h1 className={styles.box}>امکان پذیر است</h1>
+                    <h1 className={styles.box}>در دنیای توسعه نرم‌افزارهای تحت وب&nbsp;</h1>
+                    <h1 className={`${styles.box} ${styles.attentionBox}`}>امکان پذیر</h1>
+                    <h1 className={styles.box}>&nbsp;است</h1>
                 </hgroup>
             </bdi>
         </section>

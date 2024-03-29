@@ -439,7 +439,7 @@ export default function ContactUs() {
                                                   : styles.invalidValue
                                           }
                                         `}>
-                                        مقدار قسمت <span className={styles.validPart}>سبز</span>
+                                        اعداد قسمت <span className={styles.validPart}>سبز</span>
                                         تصویر را به انگلیسی وارد کپچا نمایید
                                     </li>
                                 </ul>
@@ -460,7 +460,7 @@ export default function ContactUs() {
                                                 />
                                             )}
                                         </div>
-                                        <div>
+                                        <div className={styles.refreshBox}>
                                             <button
                                                 aria-label="refresh"
                                                 aria-labelledby="captcha"
@@ -484,7 +484,7 @@ export default function ContactUs() {
                                             type="text"
                                             id="captcha"
                                             maxLength={6}
-                                            placeholder="کپچا "
+                                            placeholder="CAPTCHA"
                                             required
                                         />
                                     </div>
