@@ -1,0 +1,74 @@
+.serviceList {
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(180deg, #0f1445 0%, rgba(32, 32, 71, 1) 7%, #492d40 100%);
+    color: #ff8a35;
+}
+.serviceList .wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.serviceList .wrapper .description,
+.serviceList .wrapper .header {
+    color: #eef0f5;
+    text-align: center;
+    font-size: 2rem;
+    padding: 3rem 0;
+}
+
+.serviceList .wrapper .description {
+    font-size: 1rem;
+}
+
+.itemsWrapper {
+    display: flex;
+    justify-content: flex-start;
+    gap: 0.5rem;
+    width: 100%;
+    flex-wrap: wrap;
+    margin-bottom: 44px;
+}
+.serviceList .wrapper .showMore {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 0 44px;
+}
+.serviceList .wrapper .showMore .wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 200px;
+}
+.serviceList .wrapper .showMore .title {
+    text-align: center;
+    font-size: 1.5rem;
+    color: #d78000;
+}
+.serviceList .wrapper .showMore .img {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+@media screen and (min-width: 425px) and (max-width: 768px) {
+    .serviceList .wrapper .header {
+        font-size: 1.5rem !important;
+    }
+}
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+    .serviceList {
+        padding: 10px;
+    }
+    .serviceList .wrapper .header {
+        font-size: 1rem;
+        padding: 30px 0;
+    }
+    .serviceList .wrapper .showMore .img {
+        width: 30px;
+        height: 30px;
+    }
+}

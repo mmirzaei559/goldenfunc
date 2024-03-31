@@ -1,0 +1,14 @@
+.localSwitcher {
+    display: flex;
+    align-items: center;
+}
+
+.selectBox {
+    background-color: #727276;
+}
+
+.img {
+    color: transparent;
+    width: 30px;
+    margin: 0 0.2rem;
+}
