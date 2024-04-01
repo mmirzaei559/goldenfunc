@@ -35,7 +35,7 @@
     -o-animation: imageAnimation 15s linear infinite alternate;
     -ms-animation: imageAnimation 15s linear infinite alternate;
     animation: imageAnimation 15s linear infinite alternate;
-    background-image: url(../../../../public/header/bg_header.png);
+    background-image: url(../../../public/header/bg_header.png);
 }
 
 @keyframes imageAnimation {

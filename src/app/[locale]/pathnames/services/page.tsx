@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import styles from './services.module.css';
-import SquareBox from '../../components/SquareBox/SquareBox';
-import ServiceItemDetail from '../../components/ServiceItemDetail/ServiceItemDetail';
+import SquareBox from '../../../../components/SquareBox/SquareBox';
+import ServiceItemDetail from '../../../../components/ServiceItemDetail/ServiceItemDetail';
 import { useTranslations } from 'next-intl';
 
 export const metadata: Metadata = {

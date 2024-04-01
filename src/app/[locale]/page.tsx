@@ -1,13 +1,13 @@
 import React from 'react';
-import Header from '../components/Header/Header';
-import AutoPlaySlider from '../components/AutoPlaySlider/AutoPlaySlider';
-import ServiceList from '../components/ServiceList/ServiceList';
-import TopParallax from '../components/TopParallax/TopParallax';
-import DevelopmentProcess from '../components/DevelopmentProcess/DevelopmentProcess';
-import SeparatorLines from '../components/SeparatorLines/SeparatorLines';
-import Aesthetics from '../components/Aesthetics/Aesthetics';
-import Why from '../components/Why/Why';
-import Statistics from '../components/Statistics/Statistics';
+import Header from '../../components/Header/Header';
+import AutoPlaySlider from '../../components/AutoPlaySlider/AutoPlaySlider';
+import ServiceList from '../../components/ServiceList/ServiceList';
+import TopParallax from '../../components/TopParallax/TopParallax';
+import DevelopmentProcess from '../../components/DevelopmentProcess/DevelopmentProcess';
+import SeparatorLines from '../../components/SeparatorLines/SeparatorLines';
+import Aesthetics from '../../components/Aesthetics/Aesthetics';
+import Why from '../../components/Why/Why';
+import Statistics from '../../components/Statistics/Statistics';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {

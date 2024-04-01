@@ -1,8 +1,11 @@
 import type { Metadata } from 'next';
+import { ReactNode } from 'react';
 import { Vazirmatn } from 'next/font/google';
-import './globals.css';
-import Navbar from '../components/Navbar/Navbar';
-import Footer from '../components/Footer/Footer';
+import '../globals.css';
+import Navbar from '../../components/Navbar/Navbar';
+import Footer from '../../components/Footer/Footer';
+import { unstable_setRequestLocale } from 'next-intl/server';
+import { locales } from '../../config';
 
 export const metadata: Metadata = {
     title: 'تماس‌ با ما- GoldenFunc Web Design Agency - آژانس طراحی سایت گلدن فانک',
@@ -42,16 +45,17 @@ export const metadata: Metadata = {
     },
     category: 'technology',
 };
-
-const vazirmatn = Vazirmatn({ subsets: ['arabic', 'latin'], weight: ['400', '700', '900'] });
-
-export default function LocaleLayout({
-    children,
-    params: { locale },
-}: {
-    children: React.ReactNode;
+type Props = {
+    children: ReactNode;
     params: { locale: string };
-}) {
+};
+const vazirmatn = Vazirmatn({ subsets: ['arabic', 'latin'], weight: ['400', '700', '900'] });
+export function generateStaticParams() {
+    return locales.map((locale) => ({ locale }));
+}
+export default async function LocaleLayout({ children, params: { locale } }: Props) {
+    // Enable static rendering
+    unstable_setRequestLocale(locale);
     return (
         <html lang={locale}>
             <body className={vazirmatn.className}>

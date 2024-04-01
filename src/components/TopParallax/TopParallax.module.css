@@ -1,6 +1,6 @@
 .topParallax {
     background-color: #25252b;
-    background-image: url(../../../../public/top-parallax/parallax_l_size.webp);
+    background-image: url(../../../public/top-parallax/parallax_l_size.webp);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: top;
@@ -34,7 +34,7 @@
     font-size: 1.2rem;
 }
 .logo {
-    background-image: url(../../../../public/logo/logo.svg);
+    background-image: url(../../../public/logo/logo.svg);
     background-repeat: no-repeat;
     background-size: auto;
     background-position: center center;
@@ -61,7 +61,7 @@
     .topParallax {
         padding: 10px !important;
         padding: 10px !important;
-        background-image: url(../../../../public/top-parallax/parallax_m_size.webp);
+        background-image: url(../../../public/top-parallax/parallax_m_size.webp);
     }
     .topParallax .wrapper {
         display: flex !important;
@@ -84,7 +84,7 @@
         display: flex;
         flex-direction: column;
         justify-content: center;
-        background-image: url(../../../../public/top-parallax/parallax_s_size.webp);
+        background-image: url(../../../public/top-parallax/parallax_s_size.webp);
     }
 }
 
