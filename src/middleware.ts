@@ -1,17 +1,17 @@
 import createMiddleware from 'next-intl/middleware';
-import { type NextRequest, type NextResponse } from 'next/server';
 
-const nextIntlMiddleware = createMiddleware({
+export default createMiddleware({
+    // A list of all locales that are supported
     locales: ['en', 'fa', 'ar'],
+
+    // Used when no locale matches
     defaultLocale: 'en',
+
     localePrefix: 'never',
 });
 
-export default function (req: NextRequest): NextResponse {
-    return nextIntlMiddleware(req);
-}
-
 export const config = {
+    // Match only internationalized pathnames
     matcher: [
         '/',
         '/en',
