@@ -1,0 +1,86 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "contacts": "Contacts",
+    "pricing": "Pricing",
+    "services": "Services"
+  },
+  "HeaderTitle": {
+    "p1": " Deliver High Quality  ",
+    "p2": " Bespoke And ",
+    "p3": " Test Driven Web ",
+    "p4": " And App Solutions ",
+    "p5": " That Are Beautiful And ",
+    "p6": " Effective To Create ",
+    "p7": " Web Applications For ",
+    "p8": " Management, Accounting, ",
+    "p9": " Online Ticket ",
+    "p10": " Reservation, E-Commerce, ",
+    "p11": " Online ",
+    "p12": " Services, ",
+    "p13": " Blogs, And Everything ",
+    "p14": " Else That ",
+    "p15": " Is Possible ",
+    "p16": " On The World Wide Web."
+  },
+  "Statistics": {
+    "happyClients": "HAPPY CLIENTS",
+    "employees": "EMPLOYEES",
+    "consulting": "CONSULTING",
+    "countries": "COUNTRIES"
+  },
+  "TopParallax": {
+    "header": "Our Story",
+    "content": "Since 2019, we’ve had one thing on our mind: creating high quality, bespoke and test-driven web and app solutions. All of our services are designed specifically to grow your business. Our team has a huge passion to combine cutting-edge web design, impactful branding and intelligent digital marketing as part of one holistic package. Our mission is focuses on quality, innovation, & speed. We utilized technology to bring results to grow our clients’ businesses to prepare you for a successful future by creating something awesome together. We’re your secret digital weapon."
+  },
+  "ServiceList": {
+    "title": "We Provide Smart Solutions For All Business Needs",
+    "description": "As a business, establishing your online presence with an amazing website is crucial. With our pro packages, you can have a professionally designed bespoke website with any number of pages. We offer unlimited revisions of your design until you are happy. We offer a full and comprehensive end-to-end service, including all aspects of technical IT and development services, through to web design and digital marketing."
+  },
+  "Why": {
+    "title": "Why Do Our Customers Choose Us?",
+    "because": "People will typically choose a company that has been recommended by someone they trust, over a company without that personal connection and GoldenFunc is based on four basic principles",
+    "titleOne": "Quality",
+    "descOne": "is about meeting the needs and expectations of customers",
+    "titleTwo": "Promise Time",
+    "descTwo": "is Key to keep happy clients than find new ones!",
+    "titleThree": "Customer Satisfaction",
+    "descThree": "is an investment in your company's future",
+    "titleFour": "Responsibility",
+    "descFour": "programs can boost employee morale in the workplace and lead to greater productivity"
+  },
+  "Aesthetics": {
+    "title": "Aesthetics In Modern Web Design",
+    "header": "What is the most important thing to consider when creating a web pages aesthetic?",
+    "descriptionPartOne": "Aesthetics in website design refers to the basic principles in the visual appearance of web or mobile software developed using front-end technologies. This principle includes various components such as menus, buttons, images, icons, colors, fonts, as well as interactive features such as sounds, animations, etc. The set of these features together create a user-friendly appearance and influence the target audience. Your website or app will act as a reflection of your company or business product and should be designed according to the nature and genre of the business. In many cases, inappropriate design does not attract customers, and changing the customer's view is sometimes very long and expensive.",
+    "descriptionPartTwo": "Design principles are a set of guidelines that help designers create more beautiful and functional designs. The principles of design are usually not written formally, but you can learn them through observation and practice. This is because there is no set of design principles that apply to all ideas. Every design challenge requires its own solution. But in general, it is necessary to observe 18 important principles related to aesthetic principles in website design."
+  },
+  "DevelopmentProcess": {
+    "title": "Our Bespoke Process",
+    "header": "Quick And Easy Implementation Process",
+    "description": "Our main goal is to drive your brand forward by identifying growth opportunities and developing customized digital solutions, systems and tools. Our experts perform a thorough analysis of your needs and assess the feasibility of your ideas, while providing clear expectations from the very beginning. This team specializes in designing unique solutions that differentiate your brand from the competition and leave a lasting impression on your target audience. We understand the importance of staying ahead in a rapidly changing digital landscape and will continuously monitor and adapt our solutions to ensure their effectiveness.",
+    "plan": "CHOOSE A PLAN",
+    "meeting": "MEETING",
+    "contract": "CONTRACT",
+    "research": "RESEARCH",
+    "design": "DESIGN",
+    "build": "BUILD",
+    "qa": "Quality Assurance",
+    "launch": "LAUNCH",
+    "support": "SUPPORT"
+  },
+  "Services": {
+    "titleTop": "WHAT WE DO?",
+    "titleMiddle": "Our Team Develop Stunning Websites, Email And Social Media Campaigns That Will Deliver The Results Your Business Needs.",
+    "titleBottom": "WORK WITH US, Like What You See And Have A Project You'd Like To Discuss?"
+  },
+  "ContactUs": {
+    "title": "GET IN TOUCH WITH US"
+  },
+  "CheapWebsiteDesignServices": {
+    "title": "UPFRONT & TRANSPARENT",
+    "header": "PRICING",
+    "descriptionOne": "We understand that every project is unique, so we’ll provide bespoke quotations based on your specific requirements.",
+    "descriptionTwo": "We also believe in being transparent with our pricing, which is why we’ve detailed our starting prices and typical project costs below. This will give you a good indication of the costs involved with our service."
+  }
+}

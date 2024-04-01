@@ -1,0 +1,25 @@
+import createMiddleware from 'next-intl/middleware';
+
+export default createMiddleware({
+    // A list of all locales that are supported
+    locales: ['en', 'fa', 'ar'],
+
+    // Used when no locale matches
+    defaultLocale: 'en',
+
+    localePrefix: 'never',
+});
+
+export const config = {
+    // Match only internationalized pathnames
+    matcher: [
+        '/',
+        '/en',
+        '/fa',
+        '/ar',
+        '/(fa|en|ar)/:path*',
+        '/services',
+        '/cheap-website-design-services',
+        '/contact-us',
+    ],
+};

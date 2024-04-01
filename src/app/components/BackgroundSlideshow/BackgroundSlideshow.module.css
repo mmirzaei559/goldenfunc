@@ -1,0 +1,65 @@
+.backgroundSlideshow {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+.slideshow,
+.slideshow:after {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0px;
+    left: 0px;
+    z-index: 0;
+}
+.slideshow:after {
+    content: '';
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+.slideshow .li .span {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    color: transparent;
+    background-size: contain;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    opacity: 0;
+    z-index: 0;
+    -webkit-animation: imageAnimation 15s linear infinite alternate;
+    -moz-animation: imageAnimation 15s linear infinite alternate;
+    -o-animation: imageAnimation 15s linear infinite alternate;
+    -ms-animation: imageAnimation 15s linear infinite alternate;
+    animation: imageAnimation 15s linear infinite alternate;
+    background-image: url(../../../../public/header/bg_header.png);
+}
+
+@keyframes imageAnimation {
+    0% {
+        transform: rotate(10deg);
+        opacity: 0.5;
+    }
+
+    20% {
+        transform: scale(1.2);
+        animation-timing-function: ease-out;
+    }
+    80% {
+        transform: scale(1);
+        animation-timing-function: ease-out;
+    }
+
+    100% {
+        transform: rotate(-10deg);
+        opacity: 1;
+    }
+}
+@media screen and (min-width: 320px) and (max-width: 425px) {
+    .backgroundSlideshow {
+        display: none;
+    }
+}

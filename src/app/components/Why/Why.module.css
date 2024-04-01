@@ -1,0 +1,132 @@
+.why {
+    display: flex;
+    justify-content: center;
+    color: #3574b8;
+}
+
+.why .wrapper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.why .wrapper .textWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 0;
+}
+
+.why .wrapper .textWrapper .title {
+    margin: 2rem 0;
+    font-size: 2rem;
+    text-align: center;
+}
+.why .wrapper .textWrapper .header {
+    margin: 0 0 20px;
+    font-size: 1.2rem;
+    text-align: center;
+    color: white;
+}
+
+.why .wrapper .textWrapper .principles {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    font-size: 1.5rem;
+    line-height: 2;
+    color: #ff8a35;
+}
+
+.why .wrapper .textWrapper .principles .point {
+    color: #ffd739;
+    font-weight: 700;
+}
+
+.why .wrapper .textWrapper .description {
+    line-height: 2;
+    text-align: center;
+}
+
+.why .wrapper .textwrapper .exampletitle {
+    font-size: 1.1rem;
+    font-style: italic;
+    text-align: right;
+    margin: 2.5rem 0 5rem;
+}
+
+.why .wrapper .imgsWrapper {
+    display: flex;
+    position: relative;
+    justify-content: space-evenly;
+    overflow: hidden;
+    flex-wrap: wrap;
+    padding-bottom: 0.5rem;
+}
+
+.why .wrapper .imgsWrapper .img {
+    width: 5rem;
+}
+
+@media screen and (min-width: 425px) and (max-width: 768px) {
+    .why .wrapper .imgsWrapper .img {
+        width: 15% !important;
+        height: auto !important;
+    }
+
+    .why .wrapper .textWrapper .title,
+    .why .wrapper .textWrapper .principles {
+        font-size: 1.5rem !important;
+    }
+
+    .why .wrapper .textWrapper .header {
+        font-size: 1.3rem !important;
+    }
+}
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+    .why .wrapper {
+        flex-direction: column;
+        border: none;
+    }
+
+    .why .wrapper .textWrapper {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .why .wrapper .textWrapper .title,
+    .why .wrapper .textWrapper .principles {
+        font-size: 1rem;
+    }
+
+    .why .wrapper .textWrapper .header {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .why .wrapper .imgsWrapper {
+        width: 100%;
+        padding: 1.2rem;
+    }
+
+    .why .wrapper .imgsWrapper .img {
+        width: 34%;
+        height: 40%;
+    }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1023px) {
+    .why .wrapper .textWrapper .header {
+        text-align: center !important;
+    }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1119px) {
+    .why .wrapper .imgsWrapper .img {
+        width: 6rem;
+    }
+}
