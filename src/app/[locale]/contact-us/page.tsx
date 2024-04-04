@@ -4,15 +4,8 @@ import React, { FormEvent, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Image from "next/image";
 import styles from "./contactUs.module.css";
-import { unstable_setRequestLocale } from "next-intl/server";
 
-type Props = {
-  params: { locale: string };
-};
-
-export default function ContactUs({ params: { locale } }: Props) {
-  unstable_setRequestLocale(locale);
-
+export default function ContactUs() {
   const searchParams = useSearchParams()!;
   const planSelected = searchParams.get("packageSelected");
   const [captchas, setcaptchas] = useState([
