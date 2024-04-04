@@ -1,12 +1,12 @@
 import createMiddleware from "next-intl/middleware";
-import { pathnames, locales, localePrefix } from "./config";
+import { pathnames, locales } from "./config";
 import { NextRequest, NextResponse } from "next/server";
 
 const nextIntlMiddleware = createMiddleware({
   defaultLocale: "en",
   locales,
   pathnames,
-  localePrefix,
+  localePrefix: "never",
 });
 
 export default function (req: NextRequest): NextResponse {
