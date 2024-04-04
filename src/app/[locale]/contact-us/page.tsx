@@ -8,7 +8,7 @@ import styles from "./contactUs.module.css";
 export default function ContactUs() {
   const searchParams = useSearchParams()!;
   const planSelected = searchParams.get("packageSelected");
-  const [captchas, setcaptchas] = useState([
+  const captchas = [
     {
       value: 907430,
       pic: "awq1pd",
@@ -129,11 +129,11 @@ export default function ContactUs() {
       value: 303099,
       pic: "rtgfsx",
     },
-  ]);
-  const [captchasCount, setCaptchasCount] = useState([
+  ];
+  const captchasCount = [
     1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21,
     22, 23, 24, 25, 26, 27, 28, 29, 30,
-  ]);
+  ];
 
   const [randomCaptcha, setRandomCaptcha] = useState<any>();
   const [nameInput, setNameInput] = useState("");

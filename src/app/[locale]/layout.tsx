@@ -12,13 +12,13 @@ type Props = {
   params: { locale: string };
 };
 const locales = ["en", "ar", "fa"];
-const locale = useLocale();
 const vazirmatn = Vazirmatn({
   subsets: ["arabic", "latin"],
   weight: ["400", "700", "900"],
 });
 
 const RootLayout = ({ children }: Props) => {
+  const locale = useLocale();
   const messages = useMessages();
   unstable_setRequestLocale(locale);
   return (
