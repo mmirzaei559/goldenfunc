@@ -15,34 +15,10 @@ export const config = {
 
         // Set a cookie to remember the previous locale for
         // all requests that have a locale prefix
-        '/(en|fa|ar)/:path*',
+        '/(en|ar|fa)/:path*',
 
         // Enable redirects that add missing locales
         // (e.g. `/pathnames` -> `/en/pathnames`)
-        '/((?!_next|_vercel|.*\\..*).*)',
+        '/((?!en|_next|_vercel|.*\\..*|api/audio).*)',
     ],
 };
-
-// import createMiddleware from 'next-intl/middleware';
-
-// export default createMiddleware({
-//     // A list of all locales that are supported
-//     locales: ['en', 'fa', 'ar'],
-
-//     // Used when no locale matches
-//     defaultLocale: 'en',
-// });
-
-// export const config = {
-//     // Match only internationalized pathnames
-//     matcher: [
-//         '/',
-//         '/en',
-//         '/fa',
-//         '/ar',
-//         '/(fa|en|ar)/:path*',
-//         '/services',
-//         '/cheap-website-design-services',
-//         '/contact-us',
-//     ],
-// };

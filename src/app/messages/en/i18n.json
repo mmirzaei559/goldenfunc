@@ -1,5 +1,9 @@
 {
-  "Navigation": {
+  "metadata": {
+    "title": "Web Design Agency - GoldenFunc",
+    "description": "Web Design and Development Agency. Full-stack Web Agency With Highly Experienced React.js Developers, java Developers, Coders, SEO experts &amp; Designers"
+  },
+  "Nav": {
     "home": "Home",
     "contacts": "Contacts",
     "pricing": "Pricing",
