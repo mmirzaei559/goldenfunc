@@ -1,15 +1,24 @@
 import createMiddleware from "next-intl/middleware";
+import { pathnames, locales, localePrefix } from "./config";
+import { NextRequest, NextResponse } from "next/server";
 
-export default createMiddleware({
-  // A list of all locales that are supported
-  locales: ["en", "fa", "ar"],
-
-  // If this locale is matched, pathnames work without a prefix (e.g. `/about`)
+const nextIntlMiddleware = createMiddleware({
   defaultLocale: "en",
+  locales,
+  pathnames,
+  localePrefix,
 });
 
+export default function (req: NextRequest): NextResponse {
+  return nextIntlMiddleware(req);
+}
+
 export const config = {
-  // Skip all paths that should not be internationalized. This example skips
-  // certain folders and all pathnames with a dot (e.g. favicon.ico)
-  matcher: ["/((?!api|_next|_vercel|.*\\..*).*)"],
+  // match only internationalized pathnames
+  matcher: [
+    // Match all pathnames except for
+    // - … if they start with `/api`, `/_next` or `/_vercel`
+    // - … the ones containing a dot (e.g. `favicon.ico`)
+    "/((?!api|_next|_vercel|.*\\..*).*)",
+  ],
 };
