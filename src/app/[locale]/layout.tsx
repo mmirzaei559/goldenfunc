@@ -5,19 +5,40 @@ import Navbar from "../../components/Navbar/Navbar";
 import Footer from "../../components/Footer/Footer";
 import "../globals.css";
 import { getTranslations, unstable_setRequestLocale } from "next-intl/server";
-import { NextIntlClientProvider, useMessages } from "next-intl";
+import { NextIntlClientProvider, useLocale, useMessages } from "next-intl";
 
 type Props = {
   children: ReactNode;
   params: { locale: string };
 };
 const locales = ["en", "ar", "fa"];
+const locale = useLocale();
+const vazirmatn = Vazirmatn({
+  subsets: ["arabic", "latin"],
+  weight: ["400", "700", "900"],
+});
+
+const RootLayout = ({ children }: Props) => {
+  const messages = useMessages();
+  unstable_setRequestLocale(locale);
+  return (
+    <html lang={locale}>
+      <body className={vazirmatn.className}>
+        <NextIntlClientProvider messages={messages}>
+          <Navbar />
+          <main>{children}</main>
+          <Footer />
+        </NextIntlClientProvider>
+      </body>
+    </html>
+  );
+};
+
 export async function generateMetadata({
   params: { locale },
 }: Omit<Props, "children">) {
   const t = await getTranslations({ locale, namespace: "metadata" });
   const baseUrl = "https://www.goldenfunc.com";
-  const locales = ["en", "ar", "fa"];
   if (locale === "en") locale = "";
   const languages = locales.reduce(
     (acc, locale) => {
@@ -37,28 +58,8 @@ export async function generateMetadata({
     },
   };
 }
-const vazirmatn = Vazirmatn({
-  subsets: ["arabic", "latin"],
-  weight: ["400", "700", "900"],
-});
 
-const MainLayout = ({ children, params: { locale } }: Props) => {
-  const messages = useMessages();
-  unstable_setRequestLocale(locale);
-  return (
-    <html lang="en">
-      <body className={vazirmatn.className}>
-        <NextIntlClientProvider messages={messages}>
-          <Navbar />
-          <main>{children}</main>
-          <Footer />
-        </NextIntlClientProvider>
-      </body>
-    </html>
-  );
-};
-
-export default MainLayout;
+export default RootLayout;
 
 // export const metadata: Metadata = {
 //   title:
